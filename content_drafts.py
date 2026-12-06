@@ -429,3 +429,10 @@ DRAFTS = [
 },
 
 ]
+
+# Scheduled 6 Dec 2026 for US tax season: one module per guide in guides/, each draws its own
+# SVG charts (charts.py) on import. Research for each is in seo/research/<slug>.md.
+from guides import (estimated_tax_due_dates_2026, doordash_taxes, what_happens_if_you_dont_pay_quarterly_taxes,
+                    g_1099_k_threshold_2026, invoice_vs_receipt)
+DRAFTS += [m.DRAFT for m in (estimated_tax_due_dates_2026, doordash_taxes, what_happens_if_you_dont_pay_quarterly_taxes,
+                             g_1099_k_threshold_2026, invoice_vs_receipt)]

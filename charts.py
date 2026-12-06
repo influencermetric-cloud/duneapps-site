@@ -61,7 +61,7 @@ def hbars(name, title, rows, *, unit_fmt=lambda v: f"{v:,.0f}", note=None, highl
 
 def columns(name, title, groups, series, *, unit_fmt=lambda v: f"{v:,.0f}", note=None, height=360):
     """Grouped columns. groups: [label]; series: [(series_label, colour, [values per group])]."""
-    top, bottom, left, right = 96, 64, 70, 30
+    top, bottom, left, right = 112, 64, 70, 30
     h = height + (24 if note else 0)
     vmax = max(max(vals) for _, _, vals in series) or 1
     plot_h = height - top - bottom

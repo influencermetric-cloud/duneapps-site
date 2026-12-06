@@ -25,7 +25,10 @@ GROUPS = [
       "is-mileiq-free"]),
     ("Receipts and records",
      "What counts as proof, how long to keep it, and what a valid invoice shows.",
-     ["do-you-need-receipts-for-tax-deductions", "schedule-c-expense-categories", "how-long-to-keep-receipts", "uae-vat-record-keeping"]),
+     ["do-you-need-receipts-for-tax-deductions", "invoice-vs-receipt", "schedule-c-expense-categories", "how-long-to-keep-receipts", "uae-vat-record-keeping"]),
+    ("Taxes for the self-employed",
+     "Quarterly payments, the forms that arrive in January, and what the IRS does when you are late.",
+     ["estimated-tax-due-dates-2026", "doordash-taxes", "what-happens-if-you-dont-pay-quarterly-taxes", "1099-k-threshold-2026"]),
     ("Privacy",
      "Where your data goes, how to check, and why receipt apps pay you.",
      ["expense-tracker-apps-that-dont-sell-your-data", "receipt-apps-pay-you-pennies"]),
@@ -46,6 +49,8 @@ def card(p, featured=False):
 groups_html = ""
 for name, blurb, slugs in GROUPS:
     cards = "".join(card(INDEX[s]) for s in slugs if s in INDEX)
+    if not cards:
+        continue
     groups_html += f'''<section class="hub-group"><div class="wrap">
   <div class="gh"><h2>{name}</h2><p>{blurb}</p></div>
   <div class="grid g-3">{cards}</div>
