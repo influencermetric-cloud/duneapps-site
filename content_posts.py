@@ -102,7 +102,7 @@ POSTS = [
  "meta": 'IRS mileage rate 2026: 72.5¢ a mile to 30 June, 76¢ from 1 July. How to split your miles, what the rate covers, and every rate since 2019, plus a calculator.',
  "title": "IRS mileage rate 2026: 72.5¢, then 76¢ from 1 July",
  "description": "The IRS raised the standard mileage rate midyear. 72.5 cents a mile applies from January to June 2026 and 76 cents from July. How to split your miles, what the rate includes, and a calculator.",
- "dek": "Two rates in one year is unusual, and getting it wrong is the first thing an examiner sees. Here is the 2026 rate, the midyear change, what the rate actually covers, and a calculator that does the split.",
+ "dek": "The IRS mileage rate for 2026 is two numbers: 72.5 cents a mile to 30 June and 76 cents from 1 July. Two rates in one year is unusual, and getting it wrong is the first thing an examiner sees. Here is the 2026 rate, the midyear change, what the rate actually covers, and a calculator that does the split.",
  "topic": "Mileage",
  "date_iso": "2026-09-20", "updated": "2026-12-06",
  "og": "og-irs-mileage-rate-2026.png",
@@ -136,7 +136,7 @@ POSTS = [
  "related": ["mileage-log-for-irs-audit", "irs-mileage-log-requirements", "mileage-log-template"],
  "script": IRS_CALC_JS,
  "body": f"""
-<h2>The 2026 rates</h2>
+<h2>IRS mileage rate 2026: the two rates</h2>
 
 <table class="facts">
   <thead><tr><th>Purpose</th><th>1 Jan to 30 Jun 2026</th><th>1 Jul to 31 Dec 2026</th><th>2025, for comparison</th></tr></thead>
@@ -171,6 +171,8 @@ POSTS = [
 
 <p>If you are filing a late return or amending one, use the row for that year rather than the current figure. Plenty of apps and spreadsheets still carry an old rate; one popular tracker's App Store listing still tells people to deduct 57.5 cents a mile, which was correct in 2020.</p>
 
+<figure class="chart"><img src="/assets/charts/irs-mileage-rate-2026-history.svg" width="880" height="384" alt="IRS mileage rate 2026 compared with earlier years: 72.5 cents to June and 76 cents from July, up from 70 cents in 2025" loading="lazy" decoding="async"><figcaption>Two years in this run had a midyear change: 2022 and 2026.</figcaption></figure>
+
 <h2>Why there are two rates this year</h2>
 
 <p>The IRS sets the business rate from a study of the fixed and variable costs of running a car. Normally it publishes one figure in December and leaves it alone for twelve months. When costs move sharply inside a year it can issue a midyear adjustment. It did so in 2022, and it has done so again in 2026, raising the business rate by 3.5 cents from 1 July.</p>
@@ -184,6 +186,8 @@ POSTS = [
 {IRS_CALC_HTML}
 
 <p>Parking and tolls paid on business trips are not in the rate. Add them separately, with the receipt.</p>
+
+<p>Want the tax value too, or only know your total miles for the year? The <a href="/tools/mileage-deduction-calculator/">2026 mileage deduction calculator</a> splits a yearly total by the month you started, adds parking and tolls, and estimates what the deduction saves in income and self-employment tax.</p>
 
 <h2>What the rate includes, and what it does not</h2>
 
@@ -248,9 +252,9 @@ POSTS = [
  "meta": "HMRC’s approved mileage rate rose from 45p to 55p for the first 10,000 business miles from 6 April 2026. The 2026/27 rates, who can claim, and a calculator.",
  "title": "HMRC mileage rates 2026/27: 55p a mile, and what changed on 6 April",
  "description": "HMRC's approved mileage rate rose from 45p to 55p per mile for the first 10,000 business miles from 6 April 2026. The full 2026/27 rates for cars, motorcycles and bicycles, who can claim, and a calculator.",
- "dek": "The first rise in the approved rate in well over a decade. Here are the 2026/27 figures for employees and the self-employed, what to do if your employer pays less than the approved amount, and the records HMRC expects behind the claim.",
+ "dek": "HMRC mileage rates for 2026/27: 55p a mile for the first 10,000 business miles in a car or van, then 25p. The first rise in the approved rate in well over a decade. Here are the 2026/27 figures for employees and the self-employed, what to do if your employer pays less than the approved amount, and the records HMRC expects behind the claim.",
  "topic": "Mileage",
- "date_iso": "2026-09-20", "updated": "2026-09-20",
+ "date_iso": "2026-09-20", "updated": "2026-12-06",
  "og": "og-hmrc-mileage-rates-2026.png",
  "cta": "drivesnap",
  "cta_title": "A log HMRC can read, kept automatically.",
@@ -283,7 +287,7 @@ POSTS = [
  "related": ["mileage-log-template", "irs-mileage-log-requirements", "how-long-to-keep-receipts"],
  "script": HMRC_CALC_JS,
  "body": f"""
-<h2>The 2026/27 rates</h2>
+<h2>HMRC mileage rates 2026/27</h2>
 
 <table class="facts">
   <thead><tr><th>Vehicle</th><th>First 10,000 business miles</th><th>After 10,000 miles</th><th>Before 6 April 2026</th></tr></thead>
@@ -295,6 +299,8 @@ POSTS = [
 </table>
 
 <p>The 10,000-mile threshold resets each tax year, on 6 April. It applies per employment for employees and per business for the self-employed, and it is counted in business miles only. Commuting to your normal workplace does not count towards it, because commuting is not claimable at all.</p>
+
+<figure class="chart"><img src="/assets/charts/hmrc-mileage-rates-2026-approved-amount.svg" width="880" height="332" alt="HMRC mileage rates 2026/27 worked out: 5,000 miles £2,750, 10,000 miles £5,500, 15,000 miles £6,750, 20,000 miles £8,000" loading="lazy" decoding="async"><figcaption>The rate drops to 25p after the 10,000th business mile in the tax year, so the line flattens. Motorcycles stay at 24p and bicycles at 20p for every mile.</figcaption></figure>
 
 <h2>What changed on 6 April</h2>
 
@@ -354,9 +360,9 @@ POSTS = [
  "meta": "The IRS doesn't require a receipt for most expenses under $75, but always requires a record. What counts as proof in the US, UK, Australia and Canada.",
  "title": "Do you need receipts for tax deductions? The $75 rule and what actually counts as proof",
  "description": "The IRS does not require a receipt for most expenses under $75, but it always requires a record of the amount, date, place and business purpose. What counts as proof in the US, UK, Australia and Canada, and what to do when a receipt is lost.",
- "dek": "The honest answer is 'not always a receipt, but always a record'. Here is the actual threshold, the one expense that always needs documentation, what a bank statement does and does not prove, and the rules in the UK, Australia and Canada.",
+ "dek": "Do you need receipts for tax deductions in the US, UK, Australia or Canada? The honest answer is 'not always a receipt, but always a record'. Here is the actual threshold, the one expense that always needs documentation, what a bank statement does and does not prove, and the rules in the UK, Australia and Canada.",
  "topic": "Receipts",
- "date_iso": "2026-09-20", "updated": "2026-09-20",
+ "date_iso": "2026-09-20", "updated": "2026-12-06",
  "og": "og-do-you-need-receipts-for-tax-deductions.png",
  "cta": "receiptsnap",
  "cta_title": "The receipt, photographed the day you get it.",
@@ -394,11 +400,13 @@ POSTS = [
  ],
  "related": ["how-long-to-keep-receipts", "expense-tracker-apps-that-dont-sell-your-data", "irs-mileage-rate-2026"],
  "body": """
-<h2>The short answer</h2>
+<h2>Do you need receipts for tax deductions? The short answer</h2>
 
 <p>You do not always need a receipt. You always need a record. Those are different things, and most of the confusion on this question comes from treating them as the same.</p>
 
 <p>A receipt is one kind of evidence, usually the best kind, because it shows what was bought, from whom, for how much, and how much tax was charged. But the tax rules in every country covered here are written around <em>proving</em> an expense, and they allow other evidence to do that when a receipt is small, lost, or was never issued.</p>
+
+<figure class="chart"><img src="/assets/charts/do-you-need-receipts-for-tax-deductions-us-75-rule.svg" width="880" height="234" alt="Do you need receipts for tax deductions in the US: lodging always, $75 or more yes, under $75 a written record, and the business purpose every time" loading="lazy" decoding="async"><figcaption>The US rule in four boxes. The record of amount, date, place and purpose is needed for every expense; the receipt is what changes with the amount.</figcaption></figure>
 
 <h2>United States: the $75 rule</h2>
 
@@ -425,6 +433,8 @@ POSTS = [
 <p>For a small, routine expense that is often acceptable, combined with a note of the purpose. For anything larger, anything mixed (a shop where you bought both office supplies and groceries), or anything that involves sales tax you want to reclaim, the statement is not a substitute for the receipt.</p>
 
 <blockquote><p>The statement says you spent $212 at an office supply store. The receipt says which $212. If an examiner asks, only one of those answers the question.</p></blockquote>
+
+<figure class="shot"><img src="/assets/receiptsnap-1.png" width="414" height="900" alt="Receipt Snap home screen on iPhone showing a month of receipts read on the phone, with totals by category" loading="lazy" decoding="async"><figcaption>Receipt Snap on iPhone: each receipt photographed, read on the phone, and filed with merchant, date and total. Screenshot from the app, September 2026 sample data.</figcaption></figure>
 
 <h2>When the receipt is lost</h2>
 
@@ -461,6 +471,8 @@ POSTS = [
 
 <p>The CRA expects supporting documents for the expenses you claim and requires records to be kept for <strong>six years from the end of the tax year they relate to</strong>. Electronic records must be kept in an electronically readable form for that period. A scanned or photographed receipt counts, but the file has to still open in year six.</p>
 
+<p>Every receipt you can prove lowers your profit, and with it the tax you pay each quarter. The <a href="/tools/quarterly-estimated-tax-calculator/">quarterly estimated tax calculator</a> shows how much a year of deductions changes the payment.</p>
+
 <h2>The record that survives all four</h2>
 
 <p>Across the IRS, HMRC, ATO and CRA the same four facts keep appearing: what it cost, when, where or from whom, and why. A receipt supplies three of them. The fourth is yours to add, on the day, while you still remember. Do that consistently and the question of whether you needed the receipt stops mattering: you have the record, and the receipt is a bonus.</p>
@@ -477,9 +489,9 @@ POSTS = [
  "meta": "Most receipt apps make money from your purchase data. A 30-second App Store check shows which don't, plus five questions to ask before you trust one.",
  "title": "How to find an expense tracker that doesn't sell your data",
  "description": "Most receipt and budgeting apps make money from your purchase data. A 30-second check on the App Store tells you which ones don't, plus five questions to ask before you trust an app with a year of receipts.",
- "dek": "The App Store already tells you whether an app collects your data. Most people never look. Here is where the label is, what 'Data Linked to You' actually means for a receipt app, and the five questions that separate a tool from a data business.",
+ "dek": "Expense tracker apps that don't sell your data are easy to find once you know where to look. The App Store already tells you whether an app collects your data. Most people never look. Here is where the label is, what 'Data Linked to You' actually means for a receipt app, and the five questions that separate a tool from a data business.",
  "topic": "Privacy",
- "date_iso": "2026-09-20", "updated": "2026-09-20",
+ "date_iso": "2026-09-20", "updated": "2026-12-06",
  "og": "og-expense-tracker-apps-that-dont-sell-your-data.png",
  "cta": "receiptsnap",
  "cta_title": "The privacy label reads Data Not Collected. Because there is nothing to collect.",
@@ -507,7 +519,7 @@ POSTS = [
  ],
  "related": ["receipt-apps-pay-you-pennies", "how-long-to-keep-receipts", "do-you-need-receipts-for-tax-deductions"],
  "body": """
-<h2>The 30-second check</h2>
+<h2>The 30-second check: does this expense tracker sell your data?</h2>
 
 <p>Every app on the App Store carries a privacy label the developer is required to fill in. Open the app's page, scroll past the screenshots and reviews, and find the section headed <strong>App Privacy</strong>. There are three possible headings, and for an expense app they mean very different things:</p>
 
@@ -522,6 +534,8 @@ POSTS = [
 </table>
 
 <p>Tap into the detail and it lists categories: Purchases, Financial Info, Contact Info, Location, Identifiers. An expense tracker that collects 'Purchases' and links it to you has told you, in Apple's standard wording, that it keeps a record of what you buy attached to who you are. That is not necessarily sinister: a cloud sync service has to store your data somewhere. But it is the question answered.</p>
+
+<figure class="chart"><img src="/assets/charts/expense-tracker-that-doesnt-sell-your-data-privacy-labels.svg" width="880" height="296" alt="Expense tracker that doesn&#x27;t sell your data: the four App Store privacy label headings from Data Used to Track You to Data Not Collected" loading="lazy" decoding="async"><figcaption>Read top to bottom: the further down the label an app sits, the less of your spending leaves your phone.</figcaption></figure>
 
 <h2>Why receipt apps became data businesses</h2>
 
@@ -568,13 +582,13 @@ POSTS = [
 {
  "out": "posts/mileage-log-template.html",
  "slug": "mileage-log-template",
- "seo_title": 'Free Mileage Log Template: Excel, PDF, CSV',
+ "seo_title": 'Mileage Log Template (Free): Excel, PDF, CSV',
  "meta": 'Free mileage log template with the columns the IRS and HMRC expect: date, destination, business purpose, miles, odometer. Excel workbook, PDF or a CSV.',
  "title": "Free mileage log template with the columns the IRS and HMRC expect",
  "description": "A free mileage log template with the four columns every tax authority requires: date, destination, purpose, miles, plus odometer readings and totals. Excel, PDF or CSV.",
- "dek": "The template is simple because the rule is simple: four facts per trip, written down on the day. Take the Excel workbook, the PDF or the CSV. No email address, no sign up, no watermark.",
+ "dek": "This mileage log template is free, with no sign up. The template is simple because the rule is simple: four facts per trip, written down on the day. Take the Excel workbook, the PDF or the CSV. No email address, no sign up, no watermark.",
  "topic": "Mileage",
- "date_iso": "2026-09-20", "updated": "2026-09-20",
+ "date_iso": "2026-09-20", "updated": "2026-12-06",
  "og": "og-mileage-log-template.png",
  "cta": "drivesnap",
  "cta_title": "Or let the phone fill the template in.",
@@ -608,7 +622,7 @@ POSTS = [
  ],
  "related": ["mileage-log-for-irs-audit", "irs-mileage-log-requirements", "irs-mileage-rate-2026"],
  "body": """
-<h2>Get the template</h2>
+<h2>Get the mileage log template</h2>
 
 <div class="callout">
   <h3>Four files, all free</h3>
@@ -620,6 +634,8 @@ POSTS = [
 </div>
 
 <p>The honest caveat, stated before you download anything: <strong>a template only works if you fill it in on the day</strong>. That is not a sales line, it is the rule. IRS Publication 463 says a record kept at or near the time of the trip <em>has more value than a statement prepared later when there is generally a lack of accurate recall</em>. A blank template in a drawer and no template at all produce exactly the same deduction. If you know you will not keep it up, skip to the part about letting the phone do it.</p>
+
+<figure class="chart"><img src="/assets/shots/printable-mileage-log-template.png" width="1100" height="910" alt="Free mileage log template, printable page: date, from and to, business purpose, odometer start and end, miles, parking and tolls, with page totals" loading="lazy" decoding="async"><figcaption>The printable mileage log template as it comes out of the printer: 22 trips a page, odometer readings for the year at the top, totals at the bottom. Screenshot of our own <a href="/templates/mileage-log/">print page</a>, 6 December 2026.</figcaption></figure>
 
 <h2>What the columns are, and why each one is there</h2>
 
@@ -685,6 +701,8 @@ POSTS = [
 
 <p><strong>US:</strong> business miles in each half of 2026 × the rate for that half, so 72.5¢ to 30 June and 76¢ from 1 July. The <a href="/posts/irs-mileage-rate-2026.html">2026 rate page has a calculator</a>. <strong>UK:</strong> 55p for the first 10,000 business miles in the tax year from 6 April 2026, then 25p, with a <a href="/posts/hmrc-mileage-rates-2026.html">calculator here</a>. <strong>Canada, if you work for yourself:</strong> a different model altogether. Actual vehicle costs multiplied by business kilometres ÷ total kilometres, which is why the odometer columns matter more there than anywhere.</p>
 
+<p>The page totals give you business miles. To turn them into a deduction with both 2026 rates, enter the January to June and July to December totals in the <a href="/tools/mileage-deduction-calculator/">mileage deduction calculator</a>.</p>
+
 <h2>Common mistakes the template is designed to prevent</h2>
 
 <ul>
@@ -703,11 +721,11 @@ POSTS = [
 {
  "out": "posts/irs-mileage-log-requirements.html",
  "slug": "irs-mileage-log-requirements",
- "seo_title": 'What the IRS Requires in a Mileage Log (2026)',
+ "seo_title": 'IRS Mileage Log Requirements: The 2026 Rules',
  "meta": 'The four things every business trip record must show, the 2026 rate, why a reconstructed log fails an audit, and how long to keep it.',
- "title": "What the IRS actually requires in a mileage log",
+ "title": "IRS mileage log requirements: what a log has to show",
  "description": "The four things every business trip record must contain, what the 2026 standard rate is, why a reconstructed log fails an audit, and how long to keep it.",
- "dek": "Most people lose this deduction twice: first by not recording trips, then by trying to rebuild them in April. The requirements are short. They are worth reading once, properly.",
+ "dek": "The IRS mileage log requirements are short. Most people lose this deduction twice: first by not recording trips, then by trying to rebuild them in April. The requirements are short. They are worth reading once, properly.",
  "topic": "Mileage",
  "date_iso": "2026-09-01", "updated": "2026-12-06",
  "og": "og-irs-mileage-log-requirements.png",
@@ -744,7 +762,7 @@ POSTS = [
 
 <p>The requirements themselves are short. It is worth reading them once properly.</p>
 
-<h2>The four things every trip needs</h2>
+<h2>IRS mileage log requirements: four things every trip needs</h2>
 
 <p>For each business trip you must be able to show:</p>
 
@@ -758,6 +776,10 @@ POSTS = [
 <p>On top of the per-trip record you need your <strong>total mileage for the year</strong>, because the deduction rests on the share of your driving that was for business. Without a total, a business figure means nothing on its own.</p>
 
 <blockquote><p>The requirement people miss is <em>purpose</em>. Distance and date come from a phone easily. Purpose has to come from you, and it is the field an examiner reads first.</p></blockquote>
+
+<figure class="chart"><img src="/assets/charts/irs-mileage-log-requirements-four-elements.svg" width="880" height="234" alt="IRS mileage log requirements: date, destination, business purpose and miles for each trip, plus total miles for the year" loading="lazy" decoding="async"><figcaption>The four elements, in the order a log reads. The year's total miles, from odometer readings on 1 January and 31 December, is what the business share is measured against.</figcaption></figure>
+
+<figure class="shot"><img src="/assets/drivesnap-2.png" width="414" height="900" alt="DriveSnap classify screen: a detected drive to Newark warehouse with distance and time, swiped business or personal" loading="lazy" decoding="async"><figcaption>DriveSnap's classify screen: the date, place and miles are captured on their own; the purpose is one swipe. Screenshot from the app, sample data.</figcaption></figure>
 
 <h2>Write it down at the time</h2>
 
@@ -813,9 +835,9 @@ POSTS = [
  "meta": '3 years in the US, 5 for the UK self-employed, 6 in Canada, 5 in Australia and the UAE (15 for property). What a valid record shows and whether photos count.',
  "title": "How long do you have to keep receipts for taxes?",
  "description": "Three years in the US, five for the UK self-employed, six for UK companies and Canada, five in Australia and the UAE (fifteen for UAE property). What a valid record must show, whether photos count, and what happens when the app holding them shuts down.",
- "dek": "It depends where you file, and the range is wider than most people assume: three years in one place, fifteen in another for the same shoebox. The retention periods for six jurisdictions, with the rule each comes from.",
+ "dek": "How long to keep receipts for taxes depends on where you file. It depends where you file, and the range is wider than most people assume: three years in one place, fifteen in another for the same shoebox. The retention periods for six jurisdictions, with the rule each comes from.",
  "topic": "Records",
- "date_iso": "2026-09-01", "updated": "2026-09-20",
+ "date_iso": "2026-09-01", "updated": "2026-12-06",
  "og": "og-how-long-to-keep-receipts.png",
  "cta": "receiptsnap",
  "cta_title": "Kept on hardware you own, for as long as the rule says.",
@@ -865,6 +887,14 @@ POSTS = [
   </tbody>
 </table>
 
+<h2>How long to keep receipts for taxes, by country</h2>
+
+<figure class="chart"><img src="/assets/charts/how-long-to-keep-receipts-for-taxes-by-country.svg" width="880" height="488" alt="How long to keep receipts for taxes: 3 years US, 5 years Australia, UAE and UK self-employed, 6 years UK companies and Canada, 15 years UAE real estate" loading="lazy" decoding="async"><figcaption>The shortest and the longest are fifteen years apart. The clock starts at different points too: the IRS counts from the date you filed, HMRC from the 31 January deadline, the CRA from the end of the tax year.</figcaption></figure>
+
+<p>Count from the right start date, not from the date on the receipt. A US receipt from January 2026 supports the 2026 return, filed in April 2027, so it is kept until at least April 2030. Keep the longer period whenever two apply: a UK sole trader who is also VAT registered keeps VAT records for six years, not five. And keep anything that supports the cost of an asset, such as a car or equipment, until the period runs out for the year you sell it, because the cost is still in your figures until then.</p>
+
+<p>A practical rule that covers every country on this list except UAE property: keep seven years, then shred in batches each spring. If you scan or photograph as you go, the paper can go sooner, as long as the image is legible and complete; see <a href="/posts/do-you-need-receipts-for-tax-deductions.html">what counts as proof</a>.</p>
+
 <h2>What actually has to be on the record</h2>
 
 <p>A record is not just proof that money left your account. A card statement shows an amount and a merchant; it does not show what was bought or how much tax was charged. For most purposes a valid record shows:</p>
@@ -910,11 +940,11 @@ POSTS = [
  "slug": "uae-vat-record-keeping",
  "seo_title": 'UAE VAT Record Keeping: 5 Years, 15 for Real Estate',
  "meta": 'What the UAE FTA requires you to keep and for how long, what a valid tax invoice shows, when a simplified invoice is allowed, and what a TRN is.',
- "title": "What records UAE VAT actually requires you to keep",
+ "title": "UAE VAT record keeping: what to keep, and for how long",
  "description": "Five years, fifteen for real estate, and what has to appear on a valid tax invoice, including when a simplified invoice is allowed and what a TRN is for.",
- "dek": "VAT arrived in the UAE in 2018 at 5%, with a record-keeping regime stricter than most small businesses were used to. The rules are not complicated. The retention periods are longer than people expect.",
+ "dek": "UAE VAT record keeping, in short: VAT arrived in the UAE in 2018 at 5%, with a record-keeping regime stricter than most small businesses were used to. The rules are not complicated. The retention periods are longer than people expect.",
  "topic": "UAE VAT",
- "date_iso": "2026-09-01", "updated": "2026-09-20",
+ "date_iso": "2026-09-01", "updated": "2026-12-06",
  "og": "og-uae-vat-record-keeping.png",
  "cta": "receiptsnap",
  "cta_title": "Reads the TRN. Sets the currency to dirhams. Keeps it for fifteen years if it has to.",
@@ -945,7 +975,7 @@ POSTS = [
  ],
  "related": ["how-long-to-keep-receipts", "do-you-need-receipts-for-tax-deductions", "receipt-apps-pay-you-pennies"],
  "body": """
-<h2>How long</h2>
+<h2>UAE VAT record keeping: how long</h2>
 
 <table class="facts">
   <thead><tr><th>Record type</th><th>Retention</th></tr></thead>
@@ -982,6 +1012,14 @@ POSTS = [
 
 <!--cta-->
 
+<h2>What e-invoicing changes for record keeping</h2>
+
+<figure class="chart"><img src="/assets/charts/uae-vat-record-keeping-einvoicing-timeline.svg" width="880" height="234" alt="UAE VAT record keeping timeline: VAT from 1 January 2018, e-invoicing from 1 January 2027 above AED 50 million and from 1 July 2027 below it" loading="lazy" decoding="async"><figcaption>Retention periods do not change with e-invoicing. What changes is how a business-to-business invoice is issued.</figcaption></figure>
+
+<p>From 2027, invoices between UAE businesses move to the national e-invoicing system under Ministerial Decision 244 of 2025. A business with revenue under AED 50 million must appoint an accredited service provider by 31 March 2027 and issue through the system from 1 July 2027; above AED 50 million it starts on 1 January 2027. Sales to consumers stay outside it.</p>
+
+<p>The record-keeping duty stays the same: five years for most records, fifteen for real estate. A business that sends e-invoices still keeps its own copies, its purchase invoices and the ledger that ties them to the return. Until your start date, a correct PDF tax invoice is still valid; the <a href="/invoice-templates/uae-tax-invoice.html">UAE tax invoice template</a> carries every Article 59 field, and the <a href="/tools/invoice-generator/">free invoice generator</a> fills one in with VAT shown in AED.</p>
+
 <h2>Electronic records are fine</h2>
 
 <p>The FTA accepts electronic records provided they are complete, legible and producible on request. A clear photograph of an entire simplified tax invoice satisfies that, but photograph the whole thing. A crop that cuts off the TRN or the VAT line removes the elements that make it a tax invoice at all.</p>
@@ -1000,9 +1038,9 @@ POSTS = [
  "meta": "Months of gig driving with no log: the IRS incomplete-records rule, sampling, the 2026 rates, and why DoorDash’s own mileage number is not your deduction.",
  "title": "You forgot to track your DoorDash miles. Now what?",
  "description": "What the IRS allows when months of gig driving went unlogged: the incomplete-records rule, sampling, and why DoorDash's own number is not your deduction.",
- "dek": "You are four months in. The deliveries happened, the fuel was real, and there is no log. The rules allow less than most advice admits, and more than the panic suggests.",
+ "dek": "Forgot to track DoorDash miles? You are four months in. The deliveries happened, the fuel was real, and there is no log. The rules allow less than most advice admits, and more than the panic suggests.",
  "topic": "Mileage",
- "date_iso": "2026-09-19", "updated": "2026-09-20",
+ "date_iso": "2026-09-19", "updated": "2026-12-06",
  "og": "og-forgot-to-track-doordash-miles.png",
  "cta": "drivesnap",
  "cta_title": "Never do this again, which is the only easy part.",
@@ -1041,7 +1079,9 @@ POSTS = [
 
 <p>The other thing people reach for (rebuilding the whole year from memory and calling it a log) has a specific place in the rules, and it is not this one. Reconstruction is for records lost <em>because of reasons beyond your control</em>: the publication names fire, flood and other casualties. Forgetting to log is not a casualty.</p>
 
-<h2>What you can do</h2>
+<figure class="chart"><img src="/assets/charts/forgot-to-track-doordash-miles-rebuild-steps.svg" width="880" height="234" alt="Forgot to track DoorDash miles: export the delivery history, find two odometer readings, start a log today, reconstruct trip by trip" loading="lazy" decoding="async"><figcaption>Four steps. The third one starts the contemporaneous record that makes the reconstructed months easier to believe.</figcaption></figure>
+
+<h2>Forgot to track DoorDash miles: what you can do</h2>
 
 <p>Publication 463 has a section headed <strong>What if I Have Incomplete Records?</strong>, and it is the one that applies to you. Where you lack complete records for an element of an expense, you prove it with:</p>
 
@@ -1108,6 +1148,8 @@ POSTS = [
 <p>So a driver with 8,000 business miles in the first half and 6,000 in the second has 8,000 × 72.5¢ = $5,800, plus 6,000 × 76¢ = $4,560. A $10,360 deduction, from a spreadsheet nobody wanted to keep. There is a <a href="/posts/irs-mileage-rate-2026.html">calculator on the 2026 rate page</a>.</p>
 
 <p>Split your year at 30 June. One rate applied across the whole year is wrong twice over, and it is wrong on the page an examiner reads first.</p>
+
+<p>Once the miles are rebuilt, the <a href="/tools/mileage-deduction-calculator/">mileage deduction calculator</a> applies 72.5 cents to the January to June miles and 76 cents to the rest. Taxes on Dasher pay go beyond mileage: self-employment tax and quarterly payments are in the <a href="/tools/quarterly-estimated-tax-calculator/">quarterly estimated tax calculator</a>.</p>
 
 <h2>What to do this week</h2>
 
@@ -1290,7 +1332,7 @@ POSTS = [
  "description": "MileIQ is free for 40 drives a month, then logging stops. What the cap does to a tax record, what the paid plan costs now, and how the free tiers compare.",
  "dek": "The free tier is real, and it has a hard edge. Forty drives, then the app stops logging until next month. Here is what that costs you, what the paid plan now charges, and what the other free tiers actually allow.",
  "topic": "Mileage",
- "date_iso": "2026-09-21", "updated": "2026-09-21",
+ "date_iso": "2026-09-21", "updated": "2026-12-06",
  "og": "og-is-mileiq-free.png",
  "cta": "drivesnap",
  "cta_title": "Tracking should never be the thing you pay for.",
@@ -1327,7 +1369,7 @@ POSTS = [
  ],
  "related": ["mileage-log-for-irs-audit", "irs-mileage-log-requirements", "forgot-to-track-doordash-miles"],
  "body": """
-<h2>The short answer</h2>
+<h2>Is MileIQ free? The short answer</h2>
 
 <p>MileIQ is free for <strong>40 drives a month</strong>. After that the app stops logging until the calendar month turns over or you subscribe. The paid plan, called Unlimited, is listed at <strong>$11.66 a month billed annually</strong> or <strong>$13.99 a month billed monthly</strong>.</p>
 
@@ -1424,6 +1466,8 @@ POSTS = [
   <li><strong>Move to something that does not stop.</strong> Any tracker without a monthly cap, ours included, removes the failure mode entirely.</li>
 </ol>
 
+<figure class="shot"><img src="/assets/drivesnap-1.png" width="414" height="900" alt="DriveSnap home screen: deductible this month, business miles and recent drives with map thumbnails" loading="lazy" decoding="async"><figcaption>DriveSnap's home screen with sample data: no drive counter, because there is no drive cap. Screenshot from the app.</figcaption></figure>
+
 <h2>Where DriveSnap sits, said plainly</h2>
 
 <p>We build <a href="/drivesnap/">DriveSnap</a>, so read this section with that in mind.</p>
@@ -1446,9 +1490,9 @@ POSTS = [
  "meta": 'What an examiner rejects in a mileage log: round numbers, no business purpose, no yearly total, a log written in one sitting. With a checklist to grade yours.',
  "title": "Will your mileage log survive an IRS audit?",
  "description": "What an examiner rejects in a mileage log, the Publication 463 rule behind each one, the two allowances nobody uses, and a checklist to grade your log.",
- "dek": "An examiner is not reading your log for the truth of it. They are reading it for the four elements Publication 463 requires, and for the tells that say it was written in one sitting in April.",
+ "dek": "A mileage log for an IRS audit is judged on four elements. An examiner is not reading your log for the truth of it. They are reading it for the four elements Publication 463 requires, and for the tells that say it was written in one sitting in April.",
  "topic": "Mileage",
- "date_iso": "2026-09-21", "updated": "2026-09-21",
+ "date_iso": "2026-09-21", "updated": "2026-12-06",
  "og": "og-mileage-log-for-irs-audit.png",
  "cta": "drivesnap",
  "cta_title": "The log that passes is the one written on the day.",
@@ -1479,7 +1523,7 @@ POSTS = [
  ],
  "related": ["irs-mileage-log-requirements", "is-mileiq-free", "mileage-log-template"],
  "body": """
-<h2>What an examiner is actually checking</h2>
+<h2>How a mileage log for an IRS audit is read</h2>
 
 <p>Vehicle expenses sit in a category the tax code treats more strictly than most. The consequence is practical: an examiner does not weigh whether your claim seems plausible. They check whether the record contains the required elements, and whether it looks like it was kept when the driving happened.</p>
 
@@ -1505,6 +1549,8 @@ POSTS = [
 </table>
 
 <p>That last row is the one most logs miss completely. Without a yearly total there is no denominator, so the share of the car used for business cannot be shown, and an examiner has nothing to test your business miles against.</p>
+
+<figure class="chart"><img src="/assets/charts/mileage-log-for-irs-audit-rejection-reasons.svg" width="880" height="376" alt="Mileage log for an IRS audit: six reasons a log is rejected, from round numbers and no business purpose to commuting counted as business" loading="lazy" decoding="async"><figcaption>Five of the six come straight from a sentence in Publication 463; the sixth is arithmetic. Each is explained below.</figcaption></figure>
 
 <h2>Six things that get a log rejected</h2>
 
@@ -1673,13 +1719,13 @@ DRIVER_CALC_JS = '''<script>
 POSTS.append({
  "out": "posts/delivery-driver-mileage-deduction.html",
  "slug": "delivery-driver-mileage-deduction",
- "seo_title": "DoorDash and Uber Eats Mileage Deduction 2026: Calculator",
+ "seo_title": "DoorDash Mileage Deduction 2026: Calculator for Drivers",
  "meta": "2026 delivery mileage deduction: 72.5¢ a mile to June, 76¢ from July. What DoorDash, Uber, Instacart and Grubhub mileage numbers miss, and the log you need.",
  "title": "DoorDash, Uber Eats, Instacart and Grubhub mileage: the 2026 deduction, worked out",
  "description": "A calculator for the 2026 delivery mileage deduction with both IRS rates, what each platform's own mileage figure counts and leaves out, which miles are deductible, and what the log has to show.",
  "dek": "The apps send you a mileage number in January or February. It is the smallest your deduction could be, not the deduction. Here is how to work out the real one, and what you need to prove it.",
  "topic": "Mileage",
- "date_iso": "2026-11-15", "updated": "2026-11-15",
+ "date_iso": "2026-11-15", "updated": "2026-12-06",
  "og": "og-delivery-driver-mileage-deduction.png",
  "cta": "drivesnap",
  "cta_title": "Log the miles between orders, too.",
@@ -1719,7 +1765,7 @@ POSTS.append({
  "related": ["forgot-to-track-doordash-miles", "irs-mileage-log-requirements", "mileage-log-template"],
  "script": DRIVER_CALC_JS,
  "body": """
-<h2>The sum</h2>
+<h2>The DoorDash mileage deduction, as a sum</h2>
 
 <p>The 2026 deduction for a delivery driver using the standard mileage rate is three numbers added together:</p>
 
@@ -1749,6 +1795,10 @@ POSTS.append({
 </ul>
 
 <p>Because a driver is self-employed, that deduction lowers two taxes. Self-employment tax is 12.4% for Social Security plus 2.9% for Medicare, and the IRS applies it to 92.35% of net earnings, so $9,043 less profit is roughly $1,278 less self-employment tax. At a 12% income tax bracket it is about $1,085 less income tax as well. Around $2,360 in total, from a log. The calculator above does the same sum with your numbers, as an estimate: it leaves out the qualified business income deduction and assumes your earnings are under the Social Security wage base.</p>
+
+<figure class="chart"><img src="/assets/charts/doordash-mileage-deduction-2026-by-miles.svg" width="880" height="332" alt="DoorDash mileage deduction 2026: 6,000 miles $4,455, 12,000 miles $8,910, 20,000 miles $14,850, 30,000 miles $22,275" loading="lazy" decoding="async"><figcaption>What the deduction comes to at common yearly mileages. Run your own split in the <a href="/tools/mileage-deduction-calculator/">mileage deduction calculator</a>.</figcaption></figure>
+
+<p>The deduction lowers both income tax and self-employment tax, which a Dasher pays on profit with nothing withheld. To see what that leaves you owing each quarter, put your pay minus the deduction into the <a href="/tools/quarterly-estimated-tax-calculator/">quarterly estimated tax calculator</a>.</p>
 
 <h2>What each app's mileage number counts</h2>
 

@@ -110,9 +110,9 @@ DRAFTS = [
  "meta": "Standard mileage rate vs actual expenses for 2026: a calculator with both IRS rates, the cost per mile where actual wins, and the first-year lock-in rule.",
  "title": "Standard mileage rate vs actual expenses: which one wins for 2026",
  "description": "A calculator that compares the two IRS car deduction methods with both 2026 rates, a cost per mile table that shows which wins, two worked examples, and the first-year rule that decides what you can use later.",
- "dek": "One number settles it: what your car costs for every mile you drive, against the IRS rate. Here is how to work that out, a calculator that does it for you, and the rules that stop you changing your mind later.",
+ "dek": "Standard mileage rate vs actual expenses comes down to one number: what your car costs for every mile you drive, against the IRS rate. Here is how to work that out, a calculator that does it for you, and the rules that stop you changing your mind later.",
  "topic": "Mileage",
- "date_iso": "2026-11-18", "updated": "2026-11-18",
+ "date_iso": "2026-11-18", "updated": "2026-12-06",
  "og": "og-standard-mileage-rate-vs-actual-expenses.png",
  "cta": "drivesnap",
  "cta_title": "Both methods start with the same log.",
@@ -150,7 +150,7 @@ DRAFTS = [
  "related": ["irs-mileage-rate-2026", "delivery-driver-mileage-deduction", "irs-mileage-log-requirements"],
  "script": SVA_CALC_JS,
  "body": """
-<h2>The one division that decides it</h2>
+<h2>Standard mileage rate vs actual expenses: the one division</h2>
 
 <p>The two methods look like different worlds. One is a flat rate per business mile. The other is a stack of fuel, insurance and repair receipts. Underneath, they compare the same two numbers.</p>
 
@@ -202,6 +202,8 @@ DRAFTS = [
 <p>Actual expenses wins by about $4,800 before one adjustment: a car leased for 30 days or more may carry an <em>inclusion amount</em> that reduces the lease deduction, worked out from a table in Publication 463. And because it is a lease, the choice he makes in the first year holds for the whole lease, which is the next section.</p>
 
 <!--cta-->
+
+<figure class="chart"><img src="/assets/charts/standard-mileage-rate-vs-actual-expenses-two-examples.svg" width="880" height="384" alt="Standard mileage rate vs actual expenses: delivery driver $17,820 standard vs $7,600 actual; realtor $6,683 standard vs $11,475 actual" loading="lazy" decoding="async"><figcaption>Same rules, opposite winners. The cheap car driven hard takes the rate; the expensive car driven less takes actual expenses.</figcaption></figure>
 
 <h2>What each method lets you deduct, line by line</h2>
 
@@ -280,9 +282,9 @@ DRAFTS = [
  "meta": "Schedule C expense categories for 2026, line by line: lines 8 to 27b, the new car loan interest line, where phones and software go, and what to keep.",
  "title": "Schedule C expense categories: every line on the 2026 form, and what goes on it",
  "description": "Every expense line on the 2026 Schedule C with what belongs on it and the record to keep, the new vehicle loan interest line, where awkward costs like phones, software and platform fees go, and worked examples for a driver, a freelancer and a seller.",
- "dek": "Many lists online still show last year's form. The 2026 Schedule C splits the interest line in three. Here is every category on it, what goes where, and how to sort a year of receipts so the totals drop straight onto the form.",
+ "dek": "The Schedule C expense categories, line by line, for 2026. Many lists online still show last year's form. The 2026 Schedule C splits the interest line in three. Here is every category on it, what goes where, and how to sort a year of receipts so the totals drop straight onto the form.",
  "topic": "Receipts",
- "date_iso": "2026-11-21", "updated": "2026-11-21",
+ "date_iso": "2026-11-21", "updated": "2026-12-06",
  "og": "og-schedule-c-expense-categories.png",
  "cta": "receiptsnap",
  "cta_title": "Keep the receipt the day you get it.",
@@ -326,7 +328,7 @@ DRAFTS = [
 
 <p>The categories below decide where a deduction goes, not whether you get it. Put a legitimate expense on the wrong line and the profit at the bottom is the same. Put a personal expense on any line and it is wrong everywhere.</p>
 
-<h2>Every 2026 expense line, and what goes on it</h2>
+<h2>Schedule C expense categories: every 2026 line</h2>
 
 <p>The 2026 Schedule C is already posted on irs.gov. Its instructions are an early release draft dated 8 October 2026; the rules in this table come from that draft, or from the final 2025 instructions where a line has not changed.</p>
 
@@ -372,6 +374,10 @@ DRAFTS = [
 <p>Line 16b applies under either car method. If you take the standard mileage rate, the interest is not inside the rate; you claim the business share of it on 16b on top. The personal share may be deductible on Schedule 1-A instead, but the same dollar cannot go on both. Which car method suits you is its own question, worked through with a calculator in <a href="/posts/standard-mileage-rate-vs-actual-expenses.html">standard mileage rate vs actual expenses</a>.</p>
 
 <p>Two other changes touch line 9 and line 11. The mileage rate changed on 1 July, so the draft instructions tell you to multiply January to June miles by 72.5 cents and July to December miles by 76 cents, as covered in <a href="/posts/irs-mileage-rate-2026.html">the 2026 rate guide</a>. And the threshold for sending a 1099-NEC to a contractor rose from $600 to $2,000.</p>
+
+<figure class="chart"><img src="/assets/charts/schedule-c-expense-categories-2026-interest-lines.svg" width="880" height="234" alt="Schedule C expense categories 2026: line 16a mortgage interest, new line 16b vehicle loan interest, line 16c other interest" loading="lazy" decoding="async"><figcaption>The one structural change on the 2026 form. Lists that still show two interest lines are last year's.</figcaption></figure>
+
+<p>The total of these lines is what separates your income from your profit, and profit is what your quarterly tax is worked out on. The <a href="/tools/quarterly-estimated-tax-calculator/">quarterly estimated tax calculator</a> takes that profit and shows the payment.</p>
 
 <h2>Where the awkward expenses go</h2>
 

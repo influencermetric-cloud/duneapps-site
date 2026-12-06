@@ -1,7 +1,7 @@
 {
  "https://duneapps.com/": {
   "date": "2026-12-06",
-  "sha256": "f3175d3f3b0fb42ddb49a821f7e474a7695a827d55bdbc81f18b5c50975b82a8"
+  "sha256": "ab532711f1c2b9a72bfd245c23471fa260d089e784da19bca2bb61c94b279b4c"
  },
  "https://duneapps.com/compare/drivesnap-vs-mileiq/": {
   "date": "2026-12-06",
@@ -45,6 +45,6 @@
  },
  "https://duneapps.com/writing/": {
   "date": "2026-12-06",
-  "sha256": "3654538ca403117005ae38a8528478d8304728f804acadf0e2cda8199cbabcbb"
+  "sha256": "eea7c2b3ee641c5239a231136ff79dca1a88d30319eb47229f3fab4802d5c7c6"
  }
 }
