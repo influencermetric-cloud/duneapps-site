@@ -104,7 +104,7 @@ POSTS = [
  "description": "The IRS raised the standard mileage rate midyear. 72.5 cents a mile applies from January to June 2026 and 76 cents from July. How to split your miles, what the rate includes, and a calculator.",
  "dek": "Two rates in one year is unusual, and getting it wrong is the first thing an examiner sees. Here is the 2026 rate, the midyear change, what the rate actually covers, and a calculator that does the split.",
  "topic": "Mileage",
- "date_iso": "2026-09-20", "updated": "2026-09-20",
+ "date_iso": "2026-09-20", "updated": "2026-12-06",
  "og": "og-irs-mileage-rate-2026.png",
  "cta": "drivesnap",
  "cta_title": "Log the miles on the day, at the right rate.",
@@ -211,10 +211,12 @@ POSTS = [
 <table class="facts">
   <thead><tr><th>Method</th><th>What you track</th><th>Tends to win when</th></tr></thead>
   <tbody>
-    <tr><td><strong>Standard mileage</strong></td><td>Business miles × the rate for the period, plus parking and tolls</td><td>The car is inexpensive to run, or you want the simplest record that stands up</td></tr>
-    <tr><td><strong>Actual expenses</strong></td><td>Fuel, insurance, repairs, lease or depreciation, multiplied by your business use percentage</td><td>The car is expensive, heavily used for business, or newly bought</td></tr>
+    <tr><td><strong>Standard mileage</strong></td><td>Business miles × the rate for the period, plus parking and tolls</td><td>The car costs less per mile to own and run than the rate, or you want the simplest record that stands up</td></tr>
+    <tr><td><strong>Actual expenses</strong></td><td>Fuel, insurance, repairs, lease or depreciation, multiplied by your business use percentage</td><td>The car costs more per mile than the rate: total yearly costs divided by total miles, business and personal together</td></tr>
   </tbody>
 </table>
+
+<p>How much of the driving is for business does not decide it. The business share multiplies both methods the same way, so the only test is your cost per mile against the rate. <a href="/posts/standard-mileage-rate-vs-actual-expenses.html">Standard mileage rate vs actual expenses</a> has a calculator that runs both methods on your own numbers.</p>
 
 <p>There is a sequencing rule. If you want the standard rate for a car you own, you must choose it in the first year that car is used in your business; you can move to actual expenses later. Start with actual expenses and you generally cannot go back to the standard rate for that vehicle. Choose deliberately in year one.</p>
 
@@ -554,7 +556,7 @@ POSTS = [
 
 <h2>A note on this site</h2>
 
-<p>We make <a href="/receiptsnap/">Receipt Snap</a>, so we are not a neutral reviewer and will not rank ourselves against other apps here. What we will say is how to check: the label on our App Store page reads Data Not Collected, the app works in airplane mode, there is no account, and export is on the free tier. Run the same five questions on anything else you are considering, including ours.</p>
+<p>We make <a href="/receiptsnap/">Receipt Snap</a>, so we are not a neutral reviewer and will not rank ourselves against other apps here. What we will say is how to check: the label on our App Store page reads Data Not Collected, the app works in airplane mode, there is no account, and the backup file is on the free tier. Run the same five questions on anything else you are considering, including ours.</p>
 
 <p><strong>Related:</strong> <a href="/posts/the-bug-that-would-have-shipped.html">The bug that would have shipped</a>.</p>
 """,
@@ -707,7 +709,7 @@ POSTS = [
  "description": "The four things every business trip record must contain, what the 2026 standard rate is, why a reconstructed log fails an audit, and how long to keep it.",
  "dek": "Most people lose this deduction twice: first by not recording trips, then by trying to rebuild them in April. The requirements are short. They are worth reading once, properly.",
  "topic": "Mileage",
- "date_iso": "2026-09-01", "updated": "2026-09-20",
+ "date_iso": "2026-09-01", "updated": "2026-12-06",
  "og": "og-irs-mileage-log-requirements.png",
  "cta": "drivesnap",
  "cta_title": "The record exists on the day the trip happened.",
@@ -768,10 +770,12 @@ POSTS = [
 <table class="facts">
   <thead><tr><th>Method</th><th>What you track</th><th>Best when</th></tr></thead>
   <tbody>
-    <tr><td><strong>Standard mileage</strong></td><td>Business miles × the published rate (<strong>72.5¢ before 1 July 2026, 76¢ after</strong>)</td><td>Your car is inexpensive to run, or you want the simplest defensible record</td></tr>
-    <tr><td><strong>Actual expenses</strong></td><td>Fuel, insurance, repairs, depreciation, multiplied by your business use percentage</td><td>The vehicle is expensive, heavily used for business, or recently bought</td></tr>
+    <tr><td><strong>Standard mileage</strong></td><td>Business miles × the published rate (<strong>72.5¢ before 1 July 2026, 76¢ after</strong>)</td><td>Your car costs less per mile to own and run than the rate, or you want the simplest defensible record</td></tr>
+    <tr><td><strong>Actual expenses</strong></td><td>Fuel, insurance, repairs, depreciation, multiplied by your business use percentage</td><td>The vehicle costs more per mile than the rate: total yearly costs divided by total miles, business and personal together</td></tr>
   </tbody>
 </table>
+
+<p>How much of the driving is for business does not decide it. The business share multiplies both methods the same way, so the only test is your cost per mile against the rate. <a href="/posts/standard-mileage-rate-vs-actual-expenses.html">Standard mileage rate vs actual expenses</a> has a calculator that runs both methods on your own numbers.</p>
 
 <p>You still need the mileage log either way. The actual-expense method needs the business use percentage, and that comes from the same numbers. The rate, the midyear change and a calculator are on the <a href="/posts/irs-mileage-rate-2026.html">2026 mileage rate page</a>.</p>
 
@@ -815,7 +819,7 @@ POSTS = [
  "og": "og-how-long-to-keep-receipts.png",
  "cta": "receiptsnap",
  "cta_title": "Kept on hardware you own, for as long as the rule says.",
- "cta_text": "Receipt Snap reads the receipt on your iPhone and keeps it there: no account, no server, nothing retained by anyone but you. Export any time, without paying.",
+ "cta_text": "Receipt Snap reads the receipt on your iPhone and keeps it there: no account, no server, nothing retained by anyone but you. Back up the whole library to one file any time, without paying.",
  "checked": (f'Checked against <a href="{_IRS_KEEP}">IRS record retention guidance</a>, <a href="{_HMRC_KEEP}">HMRC self-employed records</a>, '
              f'<a href="{_HMRC_VAT}">HMRC VAT records</a>, the <a href="{_ATO_RECORDS}">ATO</a>, the <a href="{_CRA_KEEP}">CRA</a> and UAE tax legislation on 20 September 2026.'),
  "takeaways": [

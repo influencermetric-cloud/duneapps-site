@@ -3,7 +3,7 @@
 > iPhone tools that keep tax records on the device: Receipt Snap (receipt scanner, on-device OCR, no account) and DriveSnap (automatic mileage log, no drive caps). Both run without servers; the App Store privacy label reads Data Not Collected. The guides answer what tax authorities actually require from receipts and mileage logs, with the rule quoted and the source linked.
 
 ## Apps
-- [Receipt Snap](https://duneapps.com/receiptsnap/): reads merchant, date, total and tax from a receipt on the iPhone in about two seconds. Free; Pro removes the 15-scan monthly cap. App Store: https://apps.apple.com/app/id6806519870
+- [Receipt Snap](https://duneapps.com/receiptsnap/): reads merchant, date, total and tax from a receipt on the iPhone in about two seconds. Share any receipt as a photo or a one-line summary; save the whole library to one backup file. No CSV or spreadsheet export. Free with 15 scans a month; Pro removes the cap. App Store: https://apps.apple.com/app/id6806519870
 - [DriveSnap](https://duneapps.com/drivesnap/): detects drives automatically, one-swipe classification, CSV export and year-end report. No drive caps on the free tier.
 - [DriveSnap vs MileIQ](https://duneapps.com/compare/drivesnap-vs-mileiq/): side-by-side, including where MileIQ is better.
 - [PaidSnap](https://duneapps.com/paidsnap/): invoice maker for iPhone. Country packs set the heading, tax number label and tax lines for 16 countries; real PDF; no account. Free plan: three documents a month. App Store: https://apps.apple.com/app/id6814346014
