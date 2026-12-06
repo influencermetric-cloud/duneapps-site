@@ -270,10 +270,9 @@ PRIVACY = '''<section class="wrap"><div class="legal">
 
 def main():
     render(out="todo/index.html",
-           title="ToDo — a list that doesn't want your email address",
-           description="A to-do app for iPhone with no account, no subscription and nothing "
-                       "uploaded. Type a sentence and it becomes a task with the date and repeat "
-                       "already set. The list is free forever; Pro is one payment of $29.99.",
+           title="ToDo: To-Do List App for iPhone With No Account",
+           description="ToDo is a to-do list app for iPhone with no account and no subscription. Type a sentence "
+                       "and it becomes a task with the date set. Free list; Pro is one $29.99 payment.",
            canonical="https://duneapps.com/todo/", og_type="product",
            body=BODY, style=PAGE_CSS + FAQ_CSS + """
   .btn.is-soon { opacity: .96; cursor: default; }
@@ -295,7 +294,7 @@ def main():
     print("page: todo/index.html")
 
     render(out="todo/privacy/index.html",
-           title="ToDo privacy policy — nothing is collected",
+           title="ToDo Privacy Policy: Nothing Is Collected",
            description="ToDo has no accounts, no analytics and no servers, and makes no network "
                        "connections. Your tasks stay on your iPhone.",
            canonical="https://duneapps.com/todo/privacy/",

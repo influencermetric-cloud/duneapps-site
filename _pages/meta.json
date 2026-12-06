@@ -1,15 +1,15 @@
 {
   "index": {
     "out": "index.html",
-    "title": "Dune Apps \u2014 iPhone tools that keep your data on your phone",
-    "description": "iPhone tools that keep your receipts and business miles on your phone \u2014 no servers, no accounts. Plus sourced guides on what tax authorities require.",
+    "title": "Dune Apps: iPhone Apps for Receipts, Mileage and Invoices",
+    "description": "Dune Apps makes iPhone apps for receipts, business mileage and invoices that keep every record on your phone, plus free tax calculators and sourced guides.",
     "canonical": "https://duneapps.com/",
     "og": "og.png"
   },
   "drivesnap": {
     "out": "drivesnap/index.html",
-    "title": "DriveSnap \u2014 a mileage log that never leaves your phone",
-    "description": "DriveSnap records business drives automatically and keeps every one on your iPhone. No account, no servers, no drive caps. Free during launch.",
+    "title": "DriveSnap: Mileage Tracker App for iPhone, No Drive Limit",
+    "description": "DriveSnap is a mileage tracker app for iPhone that logs business drives automatically and keeps them on your phone. No account, no drive limit, free to track.",
     "canonical": "https://duneapps.com/drivesnap/",
     "og": "og-drivesnap.png",
     "og_type": "product"

@@ -312,10 +312,9 @@ PRIVACY = f'''<section class="wrap"><div class="legal">
 
 def main():
     render(out="paidsnap/index.html",
-           title="PaidSnap — invoices that get you paid",
-           description="Send a real PDF invoice from your iPhone in two minutes. No account, nothing "
-                       "uploaded, three free a month. And the price goes down the longer you stay: "
-                       "$49.99, then $39.99, then $29.99.",
+           title="PaidSnap: Invoice App for iPhone, Real PDF, No Account",
+           description="PaidSnap is an invoice app for iPhone: a real PDF invoice with your country's tax lines in two "
+                       "minutes. No account, nothing uploaded, three free documents a month.",
            canonical="https://duneapps.com/paidsnap/", og_type="product",
            body=BODY, style=PAGE_CSS + FAQ_CSS + """
   .btn.is-soon { opacity: .96; cursor: default; }
@@ -336,7 +335,7 @@ def main():
     print("page: paidsnap/index.html")
 
     render(out="paidsnap/privacy/index.html",
-           title="PaidSnap privacy policy — nothing is collected",
+           title="PaidSnap Privacy Policy: Nothing Is Collected",
            description="PaidSnap has no accounts, no analytics and no servers, and makes no network "
                        "connections. Invoices, clients and PDFs stay on your iPhone.",
            canonical="https://duneapps.com/paidsnap/privacy/",

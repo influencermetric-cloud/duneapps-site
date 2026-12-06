@@ -191,8 +191,8 @@ RS_BODY = f'''<section class="hero"><div class="wrap split">
 </div></div></section>'''
 
 render(out="receiptsnap/index.html",
-  title="Receipt Snap — receipts read on your phone and kept there",
-  description="Receipt Snap reads the merchant, date, total and tax from a receipt on your iPhone in two seconds. No account, no servers, nothing uploaded. 12 currencies.",
+  title="Receipt Snap: Receipt Scanner App for iPhone, Nothing Uploaded",
+  description="Receipt Snap is a receipt scanner app for iPhone: it reads merchant, date, total and tax in two seconds, on the phone. No account, nothing uploaded. 12 currencies.",
   canonical="https://duneapps.com/receiptsnap/", og_type="product",
   body=RS_BODY, style=PAGE_CSS + FAQ_CSS, og_image="og-receiptsnap.png",
   head=faq_ld(RS_FAQ) + '<script type="application/ld+json">' + json.dumps({
@@ -285,7 +285,7 @@ CMP_BODY = f'''<section class="hero"><div class="wrap split">
 </div></div></section>'''
 
 render(out="compare/drivesnap-vs-mileiq/index.html",
-  title="DriveSnap vs MileIQ — an honest comparison (2026)",
+  title="DriveSnap vs MileIQ: An Honest Comparison (2026)",
   description="MileIQ caps free users at 40 drives a month and keeps your location history on its servers. DriveSnap has no cap and keeps drives on your phone. Side by side.",
   canonical="https://duneapps.com/compare/drivesnap-vs-mileiq/",
   body=CMP_BODY, style=PAGE_CSS + FAQ_CSS, og_image="og-compare.png", head=faq_ld(CMP_FAQ))
