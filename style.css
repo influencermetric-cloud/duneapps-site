@@ -581,3 +581,8 @@ figure.chart img { display: block; width: 100%; height: auto; border-radius: var
 figure.chart figcaption, figure.shot figcaption { font-size: .88rem; color: var(--faint); margin-top: 10px; line-height: 1.5; }
 figure.shot { margin: 30px auto; max-width: 320px; }
 figure.shot img { display: block; width: 100%; height: auto; border-radius: 28px; box-shadow: var(--e2); }
+@media (max-width: 640px) {
+  figure.chart { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  figure.chart img { min-width: 620px; }
+}
+.calc .live-chart svg { max-width: 560px; }

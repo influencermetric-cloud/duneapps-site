@@ -70,6 +70,25 @@ ART = {
         '<path class="s" d="M118 104l-22 20 22 20M182 104l22 20-22 20M162 96l-24 58"/>'
         '<circle class="a s" cx="246" cy="178" r="22"/><path class="s" d="M236 179l7 7 13-15"/>'
     ),
+    # A calculator whose display holds the answer, with a calendar page for the due date.
+    "Taxes": (
+        _FAINT_LEFT +
+        '<rect class="g s" x="70" y="26" width="120" height="170" rx="16"/>'
+        '<rect class="a s" x="86" y="44" width="88" height="34" rx="7"/>'
+        '<circle class="s" cx="102" cy="104" r="7"/><circle class="s" cx="130" cy="104" r="7"/><circle class="s" cx="158" cy="104" r="7"/>'
+        '<circle class="s" cx="102" cy="134" r="7"/><circle class="s" cx="130" cy="134" r="7"/><circle class="s" cx="158" cy="134" r="7"/>'
+        '<circle class="s" cx="102" cy="164" r="7"/><circle class="s" cx="130" cy="164" r="7"/><circle class="a s" cx="158" cy="164" r="7"/>'
+        '<rect class="g s" x="196" y="92" width="76" height="80" rx="10"/><path class="s" d="M196 114h76M214 84v16M254 84v16"/>'
+        '<path class="s" d="M222 140l9 9 17-19"/>'
+    ),
+    # An invoice with its heading bar, lines, and the total picked out.
+    "Invoices": (
+        _FAINT_LEFT + _FAINT_RIGHT +
+        '<path class="g s" d="M88 20h96l32 32v148H88z"/><path class="s" d="M184 20v32h32"/>'
+        '<path class="s" d="M106 48h50"/><path class="f" d="M106 80h92M106 100h92M106 120h70"/>'
+        '<rect class="a" x="138" y="146" width="62" height="24" rx="6"/><path class="s" d="M106 158h20"/>'
+        '<circle class="g s" cx="222" cy="176" r="22"/><path class="s" d="M212 177l7 7 13-15"/>'
+    ),
 }
 
 

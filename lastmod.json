@@ -1,46 +1,50 @@
 {
  "https://duneapps.com/": {
   "date": "2026-12-06",
-  "sha256": "53b2e8814ae69d5c89c63a9c33e262f45ac64a5d514cf2cd5ef901e29b0a5bf6"
+  "sha256": "f3175d3f3b0fb42ddb49a821f7e474a7695a827d55bdbc81f18b5c50975b82a8"
  },
  "https://duneapps.com/compare/drivesnap-vs-mileiq/": {
   "date": "2026-12-06",
-  "sha256": "1a3af62826dbc8a24e6a1a5b65c92b8407b42c22cbd752b0681cfabf689619d2"
+  "sha256": "3eba0880e28e9a2b6cb3008531d05f3b32478097d566a25042107b3ce9ca8f8b"
  },
  "https://duneapps.com/drivesnap/": {
   "date": "2026-12-06",
-  "sha256": "36c1c99c17548c60766eb57a33da653e6eb6ffbf2cfb2a022d332d12b163798a"
+  "sha256": "4b69236789cba24d24ec0c6c82265036fd3423102ac03de201174a5ae74df5da"
  },
  "https://duneapps.com/invoice-templates/": {
-  "date": "2026-11-15",
-  "sha256": "79076191328268e75dfd1ff41c7530e90b798c67801d3796633c09a6fd6a0c9d"
+  "date": "2026-12-06",
+  "sha256": "0c3ea0903a3141e045daa4fa6a52c48e9f8c50adc2b14558b65a5ee6a7871e5a"
  },
  "https://duneapps.com/paidsnap/": {
   "date": "2026-12-06",
-  "sha256": "049aa4d0b1dfa8a047c0ac2551e6a4aacda4cf1b51dec5692d8f7806eaa42fc3"
+  "sha256": "b990b050fa871c84ae32017fa678d0efb4e62782a3db74fddbb33c3cd6892afd"
  },
  "https://duneapps.com/paidsnap/privacy/": {
   "date": "2026-12-06",
-  "sha256": "6ad509d51b7bb8f2c5a3409f2c493d763379581c4b632c22c53e87406a9d1e0e"
+  "sha256": "63cacec9cbb5795c5be14849d862fec6f72707d4df948f2bfedfad59fc483f25"
  },
  "https://duneapps.com/receiptsnap/": {
   "date": "2026-12-06",
-  "sha256": "5143045dd1045a6493df661a98d847f1dda69b1b22be3d8ba8a9c3f8b3db5d5b"
+  "sha256": "ca2c6ef4b25b93496e62f36cffe7f34e1a2c49f81453e23924f6ae3b3c58f618"
  },
  "https://duneapps.com/templates/mileage-log/": {
   "date": "2026-12-06",
-  "sha256": "7095913990ad66f2844734b883a58a7cb472c769bcc35b048cf7a99c335129b1"
+  "sha256": "6026e2d64a8efdd13ca1b0f79bb38afcffd402773cbfc603976ab977b3678a24"
  },
  "https://duneapps.com/todo/": {
   "date": "2026-12-06",
-  "sha256": "958207fcf3b279c85ac6095276832839f48eb90b60355b0104262ae8be3d1731"
+  "sha256": "295b08766fa5b94773f736f3de6160845ae2219a5fb9e109397976bc23dcc6de"
  },
  "https://duneapps.com/todo/privacy/": {
   "date": "2026-12-06",
-  "sha256": "faae3b94a8f2b5682223927a6db3f0ee46afc75f232165181589d95b8760526a"
+  "sha256": "dda0b623655239eb745f83c4110990921d2b64f627ecab534a721cb736abee76"
+ },
+ "https://duneapps.com/tools/": {
+  "date": "2026-12-06",
+  "sha256": "128dfa47e87c43f4f1c9f4367feb6d257b80188721ace38e455efbea577381a1"
  },
  "https://duneapps.com/writing/": {
   "date": "2026-12-06",
-  "sha256": "bbed4a65242097bf71ee2e68d2eb0147ee0e4eb6b96cd7d1dc87e087fa0e0ed8"
+  "sha256": "3654538ca403117005ae38a8528478d8304728f804acadf0e2cda8199cbabcbb"
  }
 }

@@ -220,8 +220,8 @@ table.inv-lines td input[type=checkbox] { width: auto; margin-top: 9px; }
 """
 
 EDITOR_JS = r"""<script>
-(function(){
-  var root=document.getElementById('fill'); if(!root) return;
+window.duneInvoice=function(root){
+  if(!root) return;
   var cfg=JSON.parse(root.getAttribute('data-cfg'));
   var body=root.querySelector('[data-lines]'), totals=root.querySelector('[data-totals]');
   var titleEl=root.querySelector('[data-title]');
@@ -342,7 +342,8 @@ EDITOR_JS = r"""<script>
     }
   });
   load(); calc();
-})();
+};
+window.duneInvoice(document.getElementById('fill'));
 </script>"""
 
 

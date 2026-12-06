@@ -109,6 +109,9 @@ FOOTER = f'''<footer>
         <a href="/posts/irs-mileage-log-requirements.html">IRS mileage log rules</a>
         <a href="/writing/">All guides</a></div>
       <div><h4>Tools &amp; help</h4>
+        <a href="/tools/mileage-deduction-calculator/">Mileage deduction calculator</a>
+        <a href="/tools/quarterly-estimated-tax-calculator/">Quarterly estimated tax calculator</a>
+        <a href="/tools/invoice-generator/">Free invoice generator</a>
         <a href="/posts/mileage-log-template.html">Free mileage log template</a>
         <a href="/templates/mileage-log/">Printable mileage log</a>
         <a href="/invoice-templates/">Invoice templates</a>
@@ -387,9 +390,10 @@ def render_article(post, index):
     meta = (f'<div class="meta"><span>By <b>Nahid Saleem</b></span><span class="dot"></span>'
             f'<span>Updated <b>{nice_date(updated)}</b></span><span class="dot"></span><span>{mins} min read</span></div>')
 
+    crumb = post.get("crumb", ("Guides", "/writing/"))
     article = f'''<div class="wrap"><div class="article-page">
 <article class="art-main">
-  <nav class="crumbs" aria-label="Breadcrumb"><span><a href="/">Home</a></span><span><a href="/writing/">Guides</a></span><span>{post["topic"]}</span></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><span><a href="/">Home</a></span><span><a href="{crumb[1]}">{crumb[0]}</a></span><span>{post["topic"]}</span></nav>
   <header class="art-head">
     <div class="art-head-top">
       <div>
@@ -421,6 +425,8 @@ def render_article(post, index):
 {post.get("script", "")}'''
 
     url = f"{SITE}/{post['out']}"
+    if url.endswith("/index.html"):
+        url = url[:-len("index.html")]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "@id": url + "#article", "headline": post["title"],
          "description": post["description"], "datePublished": published, "dateModified": updated,
@@ -434,11 +440,12 @@ def render_article(post, index):
          "articleSection": post["topic"], "inLanguage": "en"},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
-            {"@type": "ListItem", "position": 2, "name": "Guides", "item": SITE + "/writing/"},
+            {"@type": "ListItem", "position": 2, "name": crumb[0], "item": SITE + crumb[1]},
             {"@type": "ListItem", "position": 3, "name": post["title"], "item": url}]},
     ]}
     if post.get("faq"):
         ld["@graph"].append(faq_ld(post["faq"]))
+    ld["@graph"].extend(post.get("ld_extra", []))
     head = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
     head += f'<meta property="article:published_time" content="{published}"><meta property="article:modified_time" content="{updated}">'
 
@@ -527,12 +534,16 @@ def write_llms(posts):
     for p in posts:
         lines.append(f"- [{p['title']}]({SITE}/{p['out']}): {p['description']}")
     lines += ["", "## Tools",
+              f"- [Mileage deduction calculator 2026]({SITE}/tools/mileage-deduction-calculator/): splits miles at 72.5 cents (1 Jan to 30 Jun) and 76 cents (1 Jul to 31 Dec), adds parking and tolls, estimates the tax saved.",
+              f"- [Quarterly estimated tax calculator 2026]({SITE}/tools/quarterly-estimated-tax-calculator/): federal estimated tax for 1099 and gig workers from the 2026 Form 1040-ES: SE tax, standard deduction, QBI, brackets, 90/100/110% safe harbor, four due dates.",
+              f"- [Free invoice generator]({SITE}/tools/invoice-generator/): in-browser invoice with US, UK VAT, Canada GST/HST, Australia GST, UAE VAT or India GST rules; prints to PDF; nothing uploaded.",
               f"- [Free mileage log template]({SITE}/posts/mileage-log-template.html): CSV download and a printable sheet.",
               f"- [Printable mileage log]({SITE}/templates/mileage-log/): print page, plus PDF in A4 and US Letter, XLSX with formulas, CSV.",
               f"- [Delivery driver mileage deduction calculator]({SITE}/posts/delivery-driver-mileage-deduction.html): 2026 split rate, parking and tolls, estimated tax effect.",
               f"- [Free invoice templates by country]({SITE}/invoice-templates/): UAE, India, UK, US, Canada and Australia, each with the legally required fields cited, a PDF and a fill-in-the-browser version.",
-              "", "## Facts the guides are built on (verified September 2026)",
-              "- IRS standard mileage rate 2026: 72.5 cents/mile 1 Jan–30 Jun; 76 cents/mile 1 Jul–31 Dec. 2025 was 70 cents.",
+              "", "## Facts the guides are built on (re-verified 6 December 2026 where marked)",
+              "- IRS standard mileage rate 2026: 72.5 cents/mile 1 Jan to 30 Jun; 76 cents/mile 1 Jul to 31 Dec. 2025 was 70 cents. Verified on irs.gov 6 December 2026.",
+              "- 2026 estimated tax due dates: 15 April, 15 June, 15 September 2026 and 15 January 2027 (or file and pay by 1 February 2027). Safe harbor: smaller of 90% of 2026 tax or 100% of 2025 tax, 110% if 2025 AGI over $150,000. 2026 Social Security wage base $184,500; standard deduction $16,100 single, $32,200 joint. Source: 2026 Form 1040-ES, verified 6 December 2026.",
               "- IRS: receipts not required for expenses under $75 except lodging (Publication 463); keep records 3 years, 6 if income understated by more than 25%.",
               "- HMRC approved mileage rate: 55p/mile for the first 10,000 business miles from 6 April 2026 (45p before), 25p after; self-employed keep records 5 years after the 31 January deadline; VAT records 6 years.",
               "- ATO: written evidence required when total work-related claims exceed $300; records kept 5 years.",

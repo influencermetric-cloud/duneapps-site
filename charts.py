@@ -36,7 +36,7 @@ def figure(name, h, alt, caption):
             f'alt="{esc(alt)}" loading="lazy" decoding="async"><figcaption>{caption}</figcaption></figure>')
 
 
-def text(x, y, s, size=15, fill=BODY, weight=400, anchor="start"):
+def text(x, y, s, size=16, fill=BODY, weight=400, anchor="start"):
     return (f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" font-weight="{weight}" '
             f'text-anchor="{anchor}">{esc(s)}</text>')
 

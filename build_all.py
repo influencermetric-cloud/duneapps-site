@@ -21,6 +21,7 @@ import gen3; gen3.main()             # PaidSnap page + its privacy policy
 import gen4; gen4.main()             # ToDo page + its privacy policy
 import gen                           # guides, hub, template, csv (renders on import)
 import gen5; gen5.main()             # invoice templates by country + their PDFs
+import gen6; gen6.main()             # free tools: mileage, quarterly tax, invoice generator
 from content_posts import POSTS
 
 build.render_go_pages()

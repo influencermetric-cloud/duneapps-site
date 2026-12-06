@@ -27,13 +27,17 @@
 - [Schedule C expense categories: every line on the 2026 form, and what goes on it](https://duneapps.com/posts/schedule-c-expense-categories.html): Every expense line on the 2026 Schedule C with what belongs on it and the record to keep, the new vehicle loan interest line, where awkward costs like phones, software and platform fees go, and worked examples for a driver, a freelancer and a seller.
 
 ## Tools
+- [Mileage deduction calculator 2026](https://duneapps.com/tools/mileage-deduction-calculator/): splits miles at 72.5 cents (1 Jan to 30 Jun) and 76 cents (1 Jul to 31 Dec), adds parking and tolls, estimates the tax saved.
+- [Quarterly estimated tax calculator 2026](https://duneapps.com/tools/quarterly-estimated-tax-calculator/): federal estimated tax for 1099 and gig workers from the 2026 Form 1040-ES: SE tax, standard deduction, QBI, brackets, 90/100/110% safe harbor, four due dates.
+- [Free invoice generator](https://duneapps.com/tools/invoice-generator/): in-browser invoice with US, UK VAT, Canada GST/HST, Australia GST, UAE VAT or India GST rules; prints to PDF; nothing uploaded.
 - [Free mileage log template](https://duneapps.com/posts/mileage-log-template.html): CSV download and a printable sheet.
 - [Printable mileage log](https://duneapps.com/templates/mileage-log/): print page, plus PDF in A4 and US Letter, XLSX with formulas, CSV.
 - [Delivery driver mileage deduction calculator](https://duneapps.com/posts/delivery-driver-mileage-deduction.html): 2026 split rate, parking and tolls, estimated tax effect.
 - [Free invoice templates by country](https://duneapps.com/invoice-templates/): UAE, India, UK, US, Canada and Australia, each with the legally required fields cited, a PDF and a fill-in-the-browser version.
 
-## Facts the guides are built on (verified September 2026)
-- IRS standard mileage rate 2026: 72.5 cents/mile 1 Jan–30 Jun; 76 cents/mile 1 Jul–31 Dec. 2025 was 70 cents.
+## Facts the guides are built on (re-verified 6 December 2026 where marked)
+- IRS standard mileage rate 2026: 72.5 cents/mile 1 Jan to 30 Jun; 76 cents/mile 1 Jul to 31 Dec. 2025 was 70 cents. Verified on irs.gov 6 December 2026.
+- 2026 estimated tax due dates: 15 April, 15 June, 15 September 2026 and 15 January 2027 (or file and pay by 1 February 2027). Safe harbor: smaller of 90% of 2026 tax or 100% of 2025 tax, 110% if 2025 AGI over $150,000. 2026 Social Security wage base $184,500; standard deduction $16,100 single, $32,200 joint. Source: 2026 Form 1040-ES, verified 6 December 2026.
 - IRS: receipts not required for expenses under $75 except lodging (Publication 463); keep records 3 years, 6 if income understated by more than 25%.
 - HMRC approved mileage rate: 55p/mile for the first 10,000 business miles from 6 April 2026 (45p before), 25p after; self-employed keep records 5 years after the 31 January deadline; VAT records 6 years.
 - ATO: written evidence required when total work-related claims exceed $300; records kept 5 years.

@@ -146,7 +146,7 @@ table.inv-lines td input[type=checkbox] { width: auto; margin-top: 9px; }
         <h1>Australian tax invoice template, with the ATO's seven details</h1>
         <p class="dek">The ATO's rule is short enough to fit on a card: seven details under $1,000, an eighth from $1,000. The template carries all eight, so it works at any amount.</p>
       </div>
-      <svg class="topic-art" viewBox="0 0 300 220" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path class="f" d="M18 96h22M10 118h30M22 140h18"/><path class="f" d="M258 150h24M262 172h30M258 194h16"/><path class="g s" d="M92 22h116v166l-11.6-10-11.6 10-11.6-10-11.6 10-11.6-10-11.6 10-11.6-10-11.6 10-11.6-10L92 188z"/><path class="s" d="M114 52h46"/><path class="f" d="M114 74h72M114 94h60M114 114h72"/><rect class="a" x="108" y="134" width="84" height="26" rx="7"/><path class="s" d="M118 147h26M160 147h22"/><circle class="g s" cx="212" cy="46" r="22"/><path class="s" d="M202 47l7 7 13-15"/></svg>
+      <svg class="topic-art" viewBox="0 0 300 220" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path class="f" d="M18 96h22M10 118h30M22 140h18"/><path class="f" d="M258 150h24M262 172h30M258 194h16"/><path class="g s" d="M88 20h96l32 32v148H88z"/><path class="s" d="M184 20v32h32"/><path class="s" d="M106 48h50"/><path class="f" d="M106 80h92M106 100h92M106 120h70"/><rect class="a" x="138" y="146" width="62" height="24" rx="6"/><path class="s" d="M106 158h20"/><circle class="g s" cx="222" cy="176" r="22"/><path class="s" d="M212 177l7 7 13-15"/></svg>
     </div>
     <div class="meta"><span>By <b>Nahid Saleem</b></span><span class="dot"></span><span>Updated <b>15 November 2026</b></span><span class="dot"></span><span>1 min read</span></div>
     <p class="checked">Checked against <a href="https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/tax-invoices">ATO: Tax invoices</a> on 15 November 2026.</p>
@@ -234,8 +234,8 @@ table.inv-lines td input[type=checkbox] { width: auto; margin-top: 9px; }
 </aside>
 </div></div>
 <script>
-(function(){
-  var root=document.getElementById('fill'); if(!root) return;
+window.duneInvoice=function(root){
+  if(!root) return;
   var cfg=JSON.parse(root.getAttribute('data-cfg'));
   var body=root.querySelector('[data-lines]'), totals=root.querySelector('[data-totals]');
   var titleEl=root.querySelector('[data-title]');
@@ -356,7 +356,8 @@ table.inv-lines td input[type=checkbox] { width: auto; margin-top: 9px; }
     }
   });
   load(); calc();
-})();
+};
+window.duneInvoice(document.getElementById('fill'));
 </script>
 </main>
 <footer>
@@ -381,6 +382,9 @@ table.inv-lines td input[type=checkbox] { width: auto; margin-top: 9px; }
         <a href="/posts/irs-mileage-log-requirements.html">IRS mileage log rules</a>
         <a href="/writing/">All guides</a></div>
       <div><h4>Tools &amp; help</h4>
+        <a href="/tools/mileage-deduction-calculator/">Mileage deduction calculator</a>
+        <a href="/tools/quarterly-estimated-tax-calculator/">Quarterly estimated tax calculator</a>
+        <a href="/tools/invoice-generator/">Free invoice generator</a>
         <a href="/posts/mileage-log-template.html">Free mileage log template</a>
         <a href="/templates/mileage-log/">Printable mileage log</a>
         <a href="/invoice-templates/">Invoice templates</a>

@@ -51,6 +51,12 @@ TPL = '''<!doctype html><meta charset="utf-8">
 </div>
 <div class="foot">{foot}</div>'''
 
+CARDS += [
+ ("og-tools.png", "Free tools", "Mileage deduction, quarterly tax, invoice generator", "duneapps.com/tools"),
+ ("og-tool-mileage-deduction-calculator.png", "Mileage deduction calculator 2026", "72.5\u00a2 to 30 June, 76\u00a2 from 1 July, worked out", "Free \u00b7 runs in your browser"),
+ ("og-tool-quarterly-estimated-tax-calculator.png", "Quarterly estimated tax calculator 2026", "For 1099 and gig workers, with the safe harbor", "Free \u00b7 every step shown"),
+ ("og-tool-invoice-generator.png", "Free invoice generator", "No sign up. A real PDF. Your country's tax rules.", "US \u00b7 UK \u00b7 Canada \u00b7 Australia \u00b7 UAE \u00b7 India"),
+]
 import sys
 ONLY = set(sys.argv[1:])
 mark = (ROOT / "brand" / "dune-mark.svg").as_uri()
