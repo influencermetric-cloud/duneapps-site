@@ -629,7 +629,7 @@ def hub():
     body = f'''<section class="hub-head"><div class="wrap">
   <span class="eyebrow">Free tools</span>
   <h1>Free tax calculators and an invoice generator for the self-employed</h1>
-  <p>Three free tools for people who work for themselves: what your 2026 miles are worth, what to pay the IRS each quarter, and an invoice that follows your country's rules. Each runs in your browser, shows its working, and cites the rule it follows. Nothing you type is sent anywhere.</p>
+  <p>Free tax calculators for the self-employed, and an invoice generator. Three tools for people who work for themselves: what your 2026 miles are worth, what to pay the IRS each quarter, and an invoice that follows your country's rules. Each runs in your browser, shows its working, and cites the rule it follows. Nothing you type is sent anywhere.</p>
 </div></section>
 <section class="hub-group"><div class="wrap"><div class="grid g-3">{cards}</div></div></section>
 <section class="hub-group"><div class="wrap">

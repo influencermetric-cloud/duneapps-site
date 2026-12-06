@@ -1456,6 +1456,8 @@ POSTS = [
 
 <p>One detail worth carrying away. Hurdlr's App Store description, today, tells you to "deduct 57.5 cents for every mile you drive". That was the rate in 2020. The correct figures for 2026 are 72.5 cents to 30 June and 76 cents from 1 July, which is on the <a href="/posts/irs-mileage-rate-2026.html">2026 rate page</a> with the IRS source. Marketing copy goes stale; your return cannot.</p>
 
+<p>For the full side-by-side, including the places where MileIQ is the better choice, see <a href="/compare/drivesnap-vs-mileiq/">DriveSnap vs MileIQ</a>.</p>
+
 <h2>If you already hit the cap this month</h2>
 
 <ol>

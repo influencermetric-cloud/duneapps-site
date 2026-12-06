@@ -27,7 +27,7 @@ Google US top 10 (WebSearch, 6 Dec), Search Console (sc-domain:duneapps.com, 90 
 | Target search | Page | Why this page / evidence |
 |---|---|---|
 | dune apps | / | Brand; GSC "dune app" pos 40 |
-| receipt mileage invoice guides | /writing/ | Hub; links every guide |
+| guides receipts mileage invoices | /writing/ | Hub; links every guide |
 | free tax calculators for self employed | /tools/ | Hub for the three tools (new 6 Dec) |
 | mileage deduction calculator 2026 | /tools/mileage-deduction-calculator/ | Autosuggest: mileage deduction calculator 2026, irs mileage calculator 2026, mileage calculator for taxes 2026 |
 | quarterly estimated tax calculator 2026 | /tools/quarterly-estimated-tax-calculator/ | Autosuggest: quarterly estimated tax calculator 2026, 1099 tax calculator 2026, estimated tax calculator 1099, self employment tax calculator 2026 |

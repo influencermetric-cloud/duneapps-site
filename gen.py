@@ -7,7 +7,7 @@ import csv
 import io
 import pathlib
 
-from build import render, render_article, nice_date, reading_minutes, ROOT, SITE, APP_STORE
+from build import render, render_article, nice_date, reading_minutes, ROOT, SITE, APP_STORE, FAQ_CSS
 from content_posts import POSTS, INDEX
 
 # ---------- 1. Every guide ----------
@@ -94,7 +94,7 @@ w = csv.writer(buf)
 w.writerow(["Date", "From", "To", "Business purpose", "Odometer start", "Odometer end",
             "Business miles", "Personal miles", "Rate ($ per mile)", "Deduction ($)", "Parking & tolls ($)", "Notes"])
 examples = [
-    ["2026-03-14", "Home office", "Acme Corp, 120 Main St", "Client meeting — Q2 contract", 41230, 41252, 22, 0, 0.725, "=G2*I2", 0, "Rate to 30 Jun 2026: 0.725"],
+    ["2026-03-14", "Home office", "Acme Corp, 120 Main St", "Client meeting: Q2 contract", 41230, 41252, 22, 0, 0.725, "=G2*I2", 0, "Rate to 30 Jun 2026: 0.725"],
     ["2026-07-08", "Home office", "Bank, then post office", "Deposit cheques; ship samples", 42011, 42019, 8, 0, 0.76, "=G3*I3", 4.5, "Rate from 1 Jul 2026: 0.76"],
 ]
 for r in examples:
@@ -117,21 +117,44 @@ tpl_body = f'''<div class="wrap tpl" style="max-width:1000px;margin:36px auto 80
     <button class="btn btn-primary" onclick="window.print()">Print this page</button>
   </div>
   <p style="font-size:.9rem;color:var(--faint)" class="no-print">Tip: fill it in the same day, never round the miles, and write the purpose in words a stranger would understand.</p>
-  <div style="display:flex;justify-content:space-between;gap:20px;margin-top:22px;font-size:.95rem">
+  <div style="display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;margin-top:22px;font-size:.95rem">
     <span>Vehicle: ______________________</span><span>Year: ________</span>
     <span>Odometer at year start: __________</span><span>Odometer at year end: __________</span>
   </div>
-  <table>
+  <div class="tpl-scroll" style="overflow-x:auto"><table style="min-width:640px">
     <thead><tr><th style="width:11%">Date</th><th style="width:22%">From → To</th><th style="width:27%">Business purpose</th><th style="width:10%">Odo start</th><th style="width:10%">Odo end</th><th style="width:9%">Miles</th><th style="width:11%">Parking / tolls</th></tr></thead>
     <tbody>{rows}
       <tr><td colspan="5" style="text-align:right;font-weight:600">Page totals</td><td></td><td></td></tr>
     </tbody>
-  </table>
-  <p style="font-size:.82rem;color:var(--faint);margin-top:14px">IRS 2026 rate: 72.5¢ per business mile to 30 June, 76¢ from 1 July. HMRC 2026/27: 55p for the first 10,000 business miles, then 25p. Rates checked against IRS.gov and GOV.UK on 21 September 2026. Free template and guide at duneapps.com</p>
+  </table></div>
+  <p style="font-size:.82rem;color:var(--faint);margin-top:14px">IRS 2026 rate: 72.5¢ per business mile to 30 June, 76¢ from 1 July. HMRC 2026/27: 55p for the first 10,000 business miles, then 25p. Rates checked against IRS.gov and GOV.UK on 6 December 2026. Free template and guide at duneapps.com</p>
+  <div class="no-print prose" style="margin-top:60px;max-width:760px">
+    <h2>How to fill in this printable mileage log</h2>
+    <p>Write one line per business trip, on the day you drive. The IRS asks for four things on each line: the date, where you went, the business purpose, and the miles. The odometer columns make the miles provable, and the readings at the top give the year's total, which the business share is measured against.</p>
+    <figure class="chart"><img src="/assets/charts/irs-mileage-log-requirements-four-elements.svg" width="880" height="234" alt="Printable mileage log columns: date, destination, business purpose and miles for each trip" loading="lazy" decoding="async"><figcaption>The four things every line of a printable mileage log needs. Rule: IRS Publication 463.</figcaption></figure>
+    <p>A filled-in line looks like this: <em>14 Mar 2026 · Home office to Acme Corp, 120 Main St · Client meeting, Q2 contract · 41,230 · 41,252 · 22 · $0</em>. Never round the miles; 22 from the odometer beats "about 20".</p>
+    <h2>Turning the page totals into a deduction</h2>
+    <p>Keep January to June pages apart from July to December pages, because the 2026 rate changed on 1 July: 72.5 cents before, 76 cents after. Add the two totals into the <a href="/tools/mileage-deduction-calculator/">mileage deduction calculator</a> and it works out both halves. In the UK the rate goes by tax year instead: 55p to 10,000 business miles from 6 April 2026, then 25p (see <a href="/posts/hmrc-mileage-rates-2026.html">HMRC mileage rates 2026/27</a>).</p>
+    <p>For what each column has to show and why, read <a href="/posts/irs-mileage-log-requirements.html">the IRS mileage log requirements</a>; for how an examiner reads a log, <a href="/posts/mileage-log-for-irs-audit.html">mileage log for an IRS audit</a>. The <a href="/posts/mileage-log-template.html">mileage log template guide</a> explains the Excel version. Tired of paper? <a href="/drivesnap/">DriveSnap</a> logs each drive on its own.</p>
+    <section class="faqs" style="margin-top:40px"><h2 id="questions">Questions people ask</h2>
+      <details class="faq"><summary>Is a handwritten mileage log OK for the IRS?</summary><p>Yes. Publication 463 asks for an account book, diary, log or similar record made at or near the time of the trip. Paper is fine if it is filled in as you go and shows the date, destination, purpose and miles.</p></details>
+      <details class="faq"><summary>How many trips fit on one page?</summary><p>22 on this print page, 24 on the PDF versions. Use as many pages as you need and keep them together with the year-start and year-end odometer readings.</p></details>
+      <details class="faq"><summary>Do I need odometer readings for every trip?</summary><p>Not for the IRS, which asks for the miles of each trip and the total for the year. Readings per trip are the easiest way to prove the miles, and the readings on 1 January and 31 December are what give the yearly total.</p></details>
+      <details class="faq"><summary>Is there a printable mileage log PDF?</summary><p>Yes, in A4 and US Letter, linked at the top of this page, plus an Excel workbook with the 2026 rates built in and a CSV.</p></details>
+    </section>
+  </div>
 </div>'''
+import json as _json
+_faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+    {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in [
+    ("Is a handwritten mileage log OK for the IRS?", "Yes. Publication 463 asks for an account book, diary, log or similar record made at or near the time of the trip. Paper is fine if it is filled in as you go and shows the date, destination, purpose and miles."),
+    ("How many trips fit on one page?", "22 on this print page, 24 on the PDF versions. Use as many pages as you need and keep them together with the year-start and year-end odometer readings."),
+    ("Do I need odometer readings for every trip?", "Not for the IRS, which asks for the miles of each trip and the total for the year. Readings per trip are the easiest way to prove the miles, and the readings on 1 January and 31 December are what give the yearly total."),
+    ("Is there a printable mileage log PDF?", "Yes, in A4 and US Letter, linked at the top of this page, plus an Excel workbook with the 2026 rates built in and a CSV.")]]}
 render(out="templates/mileage-log/index.html", title="Printable Mileage Log (Free PDF, Excel, CSV) · Dune Apps",
        description="A free printable mileage log with the columns the IRS and HMRC require: date, route, purpose, odometer, miles. PDF in A4 or Letter, Excel and CSV.",
-       canonical=f"{SITE}/templates/mileage-log/", body=tpl_body, priority="0.6")
+       canonical=f"{SITE}/templates/mileage-log/", body=tpl_body, priority="0.7",
+       style=FAQ_CSS, head='<script type="application/ld+json">' + _json.dumps(_faq_ld) + "</script>")
 print("printable template")
 
 # ---------- 5. Real XLSX and PDF, when the libraries are available ----------

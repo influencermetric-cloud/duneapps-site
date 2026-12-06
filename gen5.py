@@ -23,6 +23,7 @@ Run: python3 gen5.py   (or build_all.py, which calls main())
 """
 import html
 import json
+import pathlib
 
 from build import render, render_article, SITE, APPS, ROOT
 
@@ -139,6 +140,7 @@ def editor(cfg):
 
 
 EDITOR_CSS = """
+  .inv-ed.untaxed label.f:has(input[name=setrate]) { display: none; }
 .inv-ed { margin: 34px 0 40px; }
 .inv-tools { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
 .inv-tools .inv-clear { background: transparent; color: var(--muted); border: 1px solid var(--line); }
@@ -368,7 +370,7 @@ COUNTRIES.append({
  "meta": "Free UAE tax invoice template with every Article 59 field: Tax Invoice heading, TRN, VAT per line in AED. PDF or fill it in online. Plus 2027 e-invoicing.",
  "title": "UAE tax invoice template, with every field the FTA requires",
  "description": "A free UAE tax invoice: PDF or fill it in online, with the Article 59 fields cited, the simplified invoice rule, foreign currency invoices, and what e-invoicing changes from 2027.",
- "dek": "A UAE tax invoice is not a format choice. Article 59 of the VAT Executive Regulation lists what it must show, and an invoice in dollars that leaves the VAT out of dirhams is not a valid tax invoice at all.",
+ "dek": "This UAE tax invoice template follows the law, not a style. A UAE tax invoice is not a format choice. Article 59 of the VAT Executive Regulation lists what it must show, and an invoice in dollars that leaves the VAT out of dirhams is not a valid tax invoice at all.",
  "checked": checked(("FTA Public Clarification VATP006 on tax invoices", UAE_VATP006),
                     ("Ministerial Decision 244 of 2025", UAE_MD244)),
  "takeaways": [
@@ -458,11 +460,11 @@ COUNTRIES.append({
 COUNTRIES.append({
  "slug": "india-gst-invoice-template", "out": "invoice-templates/india-gst-invoice.html",
  "code": "in", "paper": "a4",
- "seo_title": "GST Invoice Template (Free PDF) with Every Rule 46 Field",
+ "seo_title": "GST Invoice Format (Free PDF) with Every Rule 46 Field",
  "meta": "Free GST tax invoice template with every Rule 46 field: GSTIN, HSN/SAC, CGST and SGST or IGST, place of supply, reverse charge. PDF or fill in online.",
- "title": "GST invoice template for India, with every Rule 46 field",
+ "title": "GST invoice format for India, with every Rule 46 field",
  "description": "A free GST tax invoice: PDF or fill it in online, with the CGST Rule 46 particulars cited, HSN digits by turnover, CGST and SGST or IGST, and when you need an e-invoice instead.",
- "dek": "Rule 46 of the CGST Rules lists the particulars a tax invoice must carry, from a serial number of at most sixteen characters to the signature at the bottom. Most free templates leave three or four of them out.",
+ "dek": "The GST invoice format is set by law. Rule 46 of the CGST Rules lists the particulars a tax invoice must carry, from a serial number of at most sixteen characters to the signature at the bottom. Most free templates leave three or four of them out.",
  "checked": checked(("CGST Rule 46", IN_RULE46), ("the CBIC note on HSN digits", IN_HSN), ("the GST e-invoice portal", IN_EINV)),
  "takeaways": [
    "Supplier name, address and <strong>GSTIN</strong>; a <strong>serial number of up to 16 characters</strong>, unique for the financial year; the date.",
@@ -635,11 +637,11 @@ COUNTRIES.append({
 COUNTRIES.append({
  "slug": "us-invoice-template", "out": "invoice-templates/us-invoice.html",
  "code": "us", "paper": "letter",
- "seo_title": "Free Invoice Template (US): PDF or Fill It In Online",
+ "seo_title": "Invoice Template (Free, US): PDF or Fill It In Online",
  "meta": "Free US invoice template: PDF in Letter size or fill it in online, with sales tax. What to include, why there is no federal format, and the 2026 1099 change.",
- "title": "Free invoice template for US freelancers and small businesses",
+ "title": "Invoice template for US freelancers and small businesses, free",
  "description": "A free US invoice: PDF in Letter size or fill it in online with an optional sales tax line. What to include, why no federal law sets the format, and what the $2,000 1099-NEC threshold means in 2026.",
- "dek": "No federal law tells you what an American invoice must show. That is freedom and a trap: what decides whether you get paid on time is what your client's accounts payable team needs to see.",
+ "dek": "A free invoice template for the US, as a PDF or to fill in online. No federal law tells you what an American invoice must show. That is freedom and a trap: what decides whether you get paid on time is what your client's accounts payable team needs to see.",
  "checked": checked(("IRS: What kind of records should I keep", US_RECORDS), ("the IRS Form 1099-NEC FAQ", US_1099)),
  "takeaways": [
    "There is <strong>no federal invoice format</strong>. The IRS treats your invoices as records of gross receipts, kept with your books.",
@@ -724,11 +726,11 @@ CA_PROVINCES = [
 COUNTRIES.append({
  "slug": "canada-gst-hst-invoice-template", "out": "invoice-templates/canada-gst-hst-invoice.html",
  "code": "ca", "paper": "letter",
- "seo_title": "Canada GST/HST Invoice Template (Free) with CRA Fields",
+ "seo_title": "Canada Invoice Template (Free) with GST/HST and CRA Fields",
  "meta": "Free GST/HST invoice template with the CRA's fields at under $100, $100 to $499.99 and $500 or more, and every province's rate. PDF or fill it in online.",
- "title": "Canadian GST/HST invoice template, with the CRA's three thresholds",
+ "title": "Canada invoice template with GST/HST, and the CRA's three thresholds",
  "description": "A free GST/HST invoice: PDF in Letter size or fill it in online with each province's rate. What the CRA requires at under $100, $100 to $499.99 and $500 or more, and the registration number format.",
- "dek": "What a Canadian invoice must show depends on its total. The CRA sets three bands, and your customer needs the right fields on it to claim their input tax credit.",
+ "dek": "A Canada invoice template has to follow the CRA. What a Canadian invoice must show depends on its total. The CRA sets three bands, and your customer needs the right fields on it to claim their input tax credit.",
  "checked": checked(("CRA: Input tax credits", CA_ITC), ("the CRA GST/HST rate table", CA_RATES)),
  "takeaways": [
    "Every invoice: your business or trading name, the date, and the total.",
@@ -804,11 +806,11 @@ COUNTRIES.append({
 COUNTRIES.append({
  "slug": "australia-tax-invoice-template", "out": "invoice-templates/australia-tax-invoice.html",
  "code": "au", "paper": "a4",
- "seo_title": "Tax Invoice Template Australia (Free) with the ATO's 7 Details",
+ "seo_title": "Australia Tax Invoice Template (Free) with ATO's 7 Details",
  "meta": "Free Australian tax invoice template with the ATO's seven details, the buyer's ABN from $1,000 and the 28-day rule. PDF or fill it in online, GST worked out.",
  "title": "Australian tax invoice template, with the ATO's seven details",
  "description": "A free Australian tax invoice: PDF or fill it in online with GST worked out. The seven details the ATO requires, the buyer's identity or ABN from $1,000, and when you must provide one.",
- "dek": "The ATO's rule is short enough to fit on a card: seven details under $1,000, an eighth from $1,000. The template carries all eight, so it works at any amount.",
+ "dek": "An Australia tax invoice template only needs what the ATO lists. The ATO's rule is short enough to fit on a card: seven details under $1,000, an eighth from $1,000. The template carries all eight, so it works at any amount.",
  "checked": checked(("ATO: Tax invoices", AU_TAXINV),),
  "takeaways": [
    "Under $1,000 a tax invoice must show seven things: that it is a <strong>tax invoice</strong>, your identity, your <strong>ABN</strong>, the date, what you sold with quantity and price, the <strong>GST</strong>, and how far each item is taxable.",
@@ -994,9 +996,22 @@ def build_pdfs():
 # ---------------------------------------------------------------------------
 # Pages
 # ---------------------------------------------------------------------------
+ROOT_ASSETS = pathlib.Path(__file__).resolve().parent / "assets"
+try:
+    SHOT_H = json.loads((ROOT_ASSETS / "shots" / "heights.json").read_text())
+except FileNotFoundError:
+    SHOT_H = {}
+
+
 def page_post(co):
     e = co["editor"]
     body = co["body"].replace("<!--downloads-->", downloads_row(co))
+    shot = ROOT_ASSETS / "shots" / f"{co['slug']}-filled.png"
+    if shot.exists():
+        body += (f'\n<figure class="chart"><img src="/assets/shots/{co["slug"]}-filled.png" width="900" height="{SHOT_H.get(co["slug"], 1100)}" '
+                 f'alt="{html.escape(co["title"].split(",")[0])}: a filled-in sample invoice made with the form on this page" loading="lazy" decoding="async">'
+                 f'<figcaption>A sample invoice filled in with the form below and captured from this page on 6 December 2026. Names and amounts are made up.</figcaption></figure>\n')
+    body += ('\n<p>Invoicing a client in another country? The <a href="/tools/invoice-generator/">free invoice generator</a> has this form and five other countries\' rules on one page.</p>\n')
     body += "\n<h2>Fill it in here</h2>\n" + editor(e) + "\n<!--cta-->\n" + co.get("after", "")
     return {
         "out": co["out"], "slug": co["slug"], "seo_title": co["seo_title"], "meta": co["meta"],
@@ -1026,7 +1041,7 @@ def hub():
     body = f'''<section class="hub-head"><div class="wrap">
   <span class="eyebrow">Free templates</span>
   <h1>Invoice templates by country, with the rules cited</h1>
-  <p>An invoice that is missing a required field can cost your customer their tax credit and cost you the payment. Each template below carries the fields that country's tax authority lists, with the clause next to each one. Download the PDF, or fill it in on the page and save it as a PDF. Nothing you type leaves your browser.</p>
+  <p>Free invoice templates by country, each with the fields that country's tax authority requires. An invoice that is missing a required field can cost your customer their tax credit and cost you the payment. Want all six in one place? The <a href="/tools/invoice-generator/">free invoice generator</a> switches country rules on one page. Each template below carries the fields that country's tax authority lists, with the clause next to each one. Download the PDF, or fill it in on the page and save it as a PDF. Nothing you type leaves your browser.</p>
 </div></section>
 <section class="hub-group"><div class="wrap"><div class="grid g-3">{cards}</div></div></section>
 <section class="section" style="padding-top:40px"><div class="wrap"><div class="final reveal" style="background:var(--card);border-radius:40px;padding:56px 32px;text-align:center;box-shadow:var(--e2)">
@@ -1041,7 +1056,7 @@ def hub():
           "url": f"{SITE}/invoice-templates/",
           "hasPart": [{"@type": "WebPage", "name": p["title"], "url": f"{SITE}/{p['out']}"} for p in PAGES]}
     render(out="invoice-templates/index.html",
-           title="Free Invoice Templates by Country (PDF) · Dune Apps",
+           title="Invoice Templates by Country (Free PDF) · Dune Apps",
            description="Free invoice templates for the UAE, India, UK, US, Canada and Australia, with the fields each tax authority requires and the rule cited. PDF or online.",
            canonical=f"{SITE}/invoice-templates/", body=body, og_image="og-invoice-templates.png", priority="0.8",
            head='<script type="application/ld+json">' + json.dumps(ld) + "</script>")
